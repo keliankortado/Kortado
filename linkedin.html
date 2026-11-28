@@ -339,6 +339,18 @@ section[aria-labelledby="hero-h"] .frame>div{gap:28px !important}
 .eng-below svg{transform:scaleY(-1);margin:-14px 0 0}
 .eng-incl{margin:0 0 -6px;align-self:flex-start;color:#1E2A44;font-size:24px}
 .eng-incl svg{margin:0 0 -18px 4px}
+.lm{position:relative;margin:64px auto 0;max-width:980px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;background:#FFE29A;border:2px solid #1E2A44;border-radius:18px;padding:30px 34px;box-shadow:6px 6px 0 #1E2A44;transform:rotate(-.6deg)}
+.lm-k{font-family:'Gochi Hand',cursive;font-size:24px}
+.lm h3{margin:6px 0 0;font-size:27px;font-weight:800;letter-spacing:-.025em;line-height:1.15}
+.lm .hlw{background:linear-gradient(transparent 14%,#FFFFFF 14%,#FFFFFF 92%,transparent 92%) !important}
+.lm-f{display:flex;flex-direction:column;gap:8px}
+.lm-l{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.lm-row{display:flex;gap:10px}
+.lm-in{flex:1;min-width:0;min-height:52px;border-radius:12px;border:2px solid #1E2A44;background:#FFFFFF;padding:0 16px;font:inherit;font-size:16px;font-weight:600;box-sizing:border-box}
+.lm-in:focus-visible{outline:3px solid #2F6FD6;outline-offset:2px}
+.lm-b{min-height:52px;white-space:nowrap;cursor:pointer;font:inherit;font-weight:800}
+.lm-s{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:#4A5670}
+@media (max-width:1023px){.lm{grid-template-columns:minmax(0,1fr);transform:none}.lm-row{flex-direction:column}}
 </style>
 <style>
 .kc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
@@ -430,6 +442,7 @@ section[aria-labelledby="hero-h"] .frame>div{gap:28px !important}
 </div>
 <span class="stk" style="left: -148px; top: -40px; display: flex; align-items: flex-end; gap: 6px; transform: rotate(-4deg); position: absolute; pointer-events: auto; cursor: move; z-index: 5" aria-hidden="true"><span class="kick" style="font-size: 14px">celui qui écrit vos posts</span><svg width="60" height="46" viewBox="0 0 60 46" fill="none" stroke="#1E2A44" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6 C26 6, 44 16, 52 40"></path><path d="M42 34 L52 41 L56 29"></path></svg></span>
 </div>
+<aside class="lm" aria-labelledby="lm-h"><div class="lm-txt"><span class="lm-k">Envie d'en savoir plus ?&nbsp;</span><h3 id="lm-h">Recevez la <span class="hlw">méthode complète en 7 étapes</span>, celle qu’on applique à nos clients.</h3></div><form class="lm-f" name="methode-12-etapes" onsubmit="return kLead(this)"><label for="lm-mail" class="lm-l">Votre e-mail</label><div class="lm-row"><input id="lm-mail" class="lm-in" type="email" autocomplete="email" placeholder="camille@entreprise.fr" required=""><button type="submit" class="btn b-a pill lm-b">Je la reçois <span aria-hidden="true">→</span></button></div></form></aside>
 </div>
 </section>
 </div>
@@ -440,7 +453,7 @@ section[aria-labelledby="hero-h"] .frame>div{gap:28px !important}
 <h2 id="off-h" class="giant h2s">Ce que je vous <span class="hlw">propose</span></h2>
 <p style="margin:20px 0 0;max-width:60ch;font-size:19px;font-weight:600">Trois façons de travailler ensemble, selon le temps que vous voulez y passer.</p>
 <div class="offers">
-<article class="card offer"><h3>Coaching LinkedIn</h3><p class="pitch">Vous gardez la plume, je vous apprends à vous en servir.</p><ul><li><b>2 séances</b> d’1h15 en visio par mois</li><li>On crée une <b>méthode</b> pour trouver vos idées et écrire vos accroches</li><li><b>Relecture</b> et corrections de vos posts</li><li><b>Optimisation</b> de votre profil, ensemble</li></ul><div class="price"><b>Dès 200 € HT / mois</b><a class="btn b-w" href="#rdv">En parler <span aria-hidden="true">→</span></a></div></article>
+<article class="card offer"><h3>Coaching LinkedIn</h3><p class="pitch">Vous gardez la plume, je vous apprends à vous en servir.</p><ul><li><b>2 séances</b> d’1h30 en visio par mois</li><li>On crée une <b>méthode</b> pour trouver vos idées et écrire vos accroches</li><li><b>Relecture</b> et corrections de vos posts</li><li><b>Optimisation</b> de votre profil, ensemble</li></ul><div class="price"><b>Dès 200 € HT / mois</b><a class="btn b-w" href="#rdv">En parler <span aria-hidden="true">→</span></a></div></article>
 <article class="card offer"><h3>Stratégie d'expert</h3><p class="pitch">Une stratégie clé en main, basée sur mon expérience de 40 profils gérés.</p><ul><li><b>Audit</b> complet de votre profil et de vos posts pour voir ce qui cloche</li><li><b>Positionnement</b>, cible et ligne éditoriale</li><li><b>Refonte</b> de votre profil : titre, bannière, section Infos, sélection etc.</li><li><b>2</b> premiers posts rédigés par mes soins + <b>15</b> idées de posts prêtes à rédiger.</li></ul><div class="price"><b>Dès 600 € HT (paiement unique)</b><a class="btn b-w" href="#rdv">En parler <span aria-hidden="true">→</span></a></div></article>
 <article class="card offer feat"><span class="badge">Le plus complet</span><h3>Ghostwriting complet</h3><p class="pitch">Je m’occupe de tout. Gestion du profil à 100%. Vous n'avez rien à faire.</p><ul><li><b>Stratégie</b> et profil optimisé inclus</li><li>Un <b>entretien</b> par mois pour capter vos idées</li><li><b>Posts</b> rédigés dans votre voix, publiés pour vous.&nbsp;</li><li>Développement du <b>réseau</b>, <b>prospection</b> et <b>rapport</b> mensuel</li><li>Une <b>maquette</b> de votre futur profil, présentée <b>gratuitement</b> lors d’un 2e rendez-vous pour vous montrer ma vision</li></ul><div class="price"><b>De 650 à 1350 € HT / mois</b><a class="btn b-a" href="#rdv">Prendre rendez-vous <span aria-hidden="true">→</span></a></div></article>
 </div>
@@ -650,6 +663,7 @@ section[aria-labelledby="hero-h"] .frame>div{gap:28px !important}
 </div>
 <span class="stk" style="left: -148px; top: -40px; display: flex; align-items: flex-end; gap: 6px; transform: rotate(-4deg); position: absolute; pointer-events: auto; cursor: move; z-index: 5" aria-hidden="true"><span class="kick" style="font-size: 14px">celui qui écrit vos posts</span><svg width="60" height="46" viewBox="0 0 60 46" fill="none" stroke="#1E2A44" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6 C26 6, 44 16, 52 40"></path><path d="M42 34 L52 41 L56 29"></path></svg></span>
 </div>
+<aside class="lm" aria-labelledby="lm-h"><div class="lm-txt"><span class="lm-k">Envie d'en savoir plus ?&nbsp;</span><h3 id="lm-h">Recevez la <span class="hlw">méthode complète en 7 étapes</span>, celle qu’on applique à nos clients.</h3></div><form class="lm-f" name="methode-12-etapes" onsubmit="return kLead(this)"><label for="lm-mail" class="lm-l">Votre e-mail</label><div class="lm-row"><input id="lm-mail" class="lm-in" type="email" autocomplete="email" placeholder="camille@entreprise.fr" required=""><button type="submit" class="btn b-a pill lm-b">Je la reçois <span aria-hidden="true">→</span></button></div></form></aside>
 </div>
 </section>
 </div>
@@ -660,7 +674,7 @@ section[aria-labelledby="hero-h"] .frame>div{gap:28px !important}
 <h2 id="off-h" class="giant h2s">Ce que je vous <span class="hlw">propose</span></h2>
 <p style="margin:20px 0 0;max-width:60ch;font-size:19px;font-weight:600">Trois façons de travailler ensemble, selon le temps que vous voulez y passer.</p>
 <div class="offers">
-<article class="card offer"><h3>Coaching LinkedIn</h3><p class="pitch">Vous gardez la plume, je vous apprends à vous en servir.</p><ul><li><b>2 séances</b> d’1h15 en visio par mois</li><li>On crée une <b>méthode</b> pour trouver vos idées et écrire vos accroches</li><li><b>Relecture</b> et corrections de vos posts</li><li><b>Optimisation</b> de votre profil, ensemble</li></ul><div class="price"><b>Dès 200 € HT / mois</b><a class="btn b-w" href="#rdv">En parler <span aria-hidden="true">→</span></a></div></article>
+<article class="card offer"><h3>Coaching LinkedIn</h3><p class="pitch">Vous gardez la plume, je vous apprends à vous en servir.</p><ul><li><b>2 séances</b> d’1h30 en visio par mois</li><li>On crée une <b>méthode</b> pour trouver vos idées et écrire vos accroches</li><li><b>Relecture</b> et corrections de vos posts</li><li><b>Optimisation</b> de votre profil, ensemble</li></ul><div class="price"><b>Dès 200 € HT / mois</b><a class="btn b-w" href="#rdv">En parler <span aria-hidden="true">→</span></a></div></article>
 <article class="card offer"><h3>Stratégie d'expert</h3><p class="pitch">Une stratégie clé en main, basée sur mon expérience de 40 profils gérés.</p><ul><li><b>Audit</b> complet de votre profil et de vos posts pour voir ce qui cloche</li><li><b>Positionnement</b>, cible et ligne éditoriale</li><li><b>Refonte</b> de votre profil : titre, bannière, section Infos, sélection etc.</li><li><b>2</b> premiers posts rédigés par mes soins + <b>15</b> idées de posts prêtes à rédiger.</li></ul><div class="price"><b>Dès 600 € HT (paiement unique)</b><a class="btn b-w" href="#rdv">En parler <span aria-hidden="true">→</span></a></div></article>
 <article class="card offer feat"><span class="badge">Le plus complet</span><h3>Ghostwriting complet</h3><p class="pitch">Je m’occupe de tout. Gestion du profil à 100%. Vous n'avez rien à faire.</p><ul><li><b>Stratégie</b> et profil optimisé inclus</li><li>Un <b>entretien</b> par mois pour capter vos idées</li><li><b>Posts</b> rédigés dans votre voix, publiés pour vous.&nbsp;</li><li>Développement du <b>réseau</b>, <b>prospection</b> et <b>rapport</b> mensuel</li><li>Une <b>maquette</b> de votre futur profil, présentée <b>gratuitement</b> lors d’un 2e rendez-vous pour vous montrer ma vision</li></ul><div class="price"><b>De 650 à 1350 € HT / mois</b><a class="btn b-a" href="#rdv">Prendre rendez-vous <span aria-hidden="true">→</span></a></div></article>
 </div>
