@@ -416,6 +416,18 @@ footer span a{display:inline-block;padding:8px 0}
 #rdv .cal-gate{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:240px;padding:20px;text-align:center}
 #rdv .cal-gate span{color:#4A5670;font-weight:500;max-width:36ch}
 </style>
+<style>
+/* Simulateur : résultat toujours visible sur mobile */
+.in-sticky{display:none}
+@media (max-width:1023px){
+#inaction.sheet{overflow:clip !important}
+#inaction .in-sticky{display:flex;position:sticky;bottom:12px;z-index:5;margin-top:16px;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border:2px solid #1E2A44;border-radius:14px;background:#1E2A44;color:#FFFFFF;box-shadow:4px 4px 0 #FFB000;text-decoration:none}
+#inaction .in-sticky span{font-size:13px;font-weight:700;line-height:1.25;color:#C9D3E3}
+#inaction .in-sticky b{font-size:26px;font-weight:800;letter-spacing:-0.04em;color:#FFB000;white-space:nowrap}
+#inaction .sim>.cell{padding:48px 20px !important}
+#inaction .slb{padding:10px 14px 2px}
+}
+</style>
 </head>
 <body>
 <div id="dc-root">
@@ -650,9 +662,10 @@ footer span a{display:inline-block;padding:8px 0}
 <div class="slb"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><label for="i-tx" style="font-weight: 800; font-size: 15px">Rendez-vous transformés en clients</label><span class="mono" style="font-size: 20px; font-weight: 600">25 %</span></div><input id="i-tx" class="rng" type="range" min="5" max="80" step="1" value="25"></div>
 <div class="slb"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><label for="i-val" style="font-weight: 800; font-size: 15px">Valeur moyenne d’un nouveau client</label><span class="mono" style="font-size: 20px; font-weight: 600">3 000 €</span></div><input id="i-val" class="rng" type="range" min="500" max="30000" step="100" value="3000"></div>
 </div>
+<a class="in-sticky" href="#in-res" aria-hidden="true" tabindex="-1"><span>Chaque mois,<br>vous laissez passer</span><b>4 500 €</b></a>
 </div>
 <div class="cell" style="padding: 72px 40px; background: #FFB000; display: flex; align-items: center">
-<div class="card tilt tl" aria-live="polite" style="width: 100%; padding: 34px">
+<div id="in-res" class="card tilt tl" aria-live="polite" style="width: 100%; padding: 34px">
 
 <p style="margin: 22px 0 0; font-weight: 700; color: #4A5670">Chaque mois vous laissez passer :</p>
 <p style="margin: 4px 0 0; font-size: clamp(60px, 6vw, 92px); font-weight: 800; letter-spacing: -0.06em; line-height: .95">4 500 €</p>
@@ -973,9 +986,10 @@ footer span a{display:inline-block;padding:8px 0}
 <div class="slb"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><label for="i-tx" style="font-weight: 800; font-size: 15px">Rendez-vous transformés en clients</label><span class="mono" style="font-size: 20px; font-weight: 600">{{txTxt}}</span></div><input id="i-tx" class="rng" type="range" min="5" max="80" step="1" value="{{tx}}" onInput="{{onTx}}"></div>
 <div class="slb"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><label for="i-val" style="font-weight: 800; font-size: 15px">Valeur moyenne d’un nouveau client</label><span class="mono" style="font-size: 20px; font-weight: 600">{{valTxt}}</span></div><input id="i-val" class="rng" type="range" min="500" max="30000" step="100" value="{{val}}" onInput="{{onVal}}"></div>
 </div>
+<a class="in-sticky" href="#in-res" aria-hidden="true" tabindex="-1"><span>Chaque mois,<br>vous laissez passer</span><b>{{perteMois}}</b></a>
 </div>
 <div class="cell" style="padding: 72px 40px; background: #FFB000; display: flex; align-items: center">
-<div class="card tilt tl" aria-live="polite" style="width: 100%; padding: 34px">
+<div id="in-res" class="card tilt tl" aria-live="polite" style="width: 100%; padding: 34px">
 
 <p style="margin: 22px 0 0; font-weight: 700; color: #4A5670">Chaque mois vous laissez passer :</p>
 <p style="margin: 4px 0 0; font-size: clamp(60px, 6vw, 92px); font-weight: 800; letter-spacing: -0.06em; line-height: .95">{{perteMois}}</p>
