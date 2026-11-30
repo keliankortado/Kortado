@@ -691,6 +691,29 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://kortado.fr/"}, {"@type": "ListItem", "position": 2, "name": "Cas clients", "item": "https://kortado.fr/cas-clients"}, {"@type": "ListItem", "position": 3, "name": "Google Ads", "item": "https://kortado.fr/google-ads"}, {"@type": "ListItem", "position": 4, "name": "Cas client Google Ads · Recyclage industriel", "item": "https://kortado.fr/cas-recyclage"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Faut-il augmenter le budget pour avoir plus de demandes ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas forcément. Ici, le budget est resté identique : les conversions ont augmenté de 45 % et chaque conversion coûte 30 € de moins."}}, {"@type": "Question", "name": "Faut-il tout reconstruire ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. La structure par service était une bonne base, on l’a gardée. Le travail a porté sur les annonces, les mots-clés, les audiences et la qualité."}}, {"@type": "Question", "name": "En combien de temps voit-on des résultats ?", "acceptedAnswer": {"@type": "Answer", "text": "Deux mois après la reprise du compte, le coût par conversion avait baissé de 38 %."}}, {"@type": "Question", "name": "Combien de temps a duré l’ accompagnement ?", "acceptedAnswer": {"@type": "Answer", "text": "Quatre mois."}}, {"@type": "Question", "name": "Pourquoi des annonces étaient refusées ?", "acceptedAnswer": {"@type": "Answer", "text": "À cause de l’utilisation d’un nom de marque dans les annonces. Une annonce refusée ne diffuse pas."}}]}</script>
+<style>
+/* Lot 30 nov. 2026 */
+/* Gros logo du pied de page cliquable */
+.flogo{display:block;width:fit-content;color:#FFFFFF;text-decoration:none;transition:color .15s ease}.flogo span{display:inline-block;transition:transform .2s ease}.flogo:hover{color:#FFB000}.flogo:hover span{transform:translateX(10px)}.flogo:focus-visible{outline:3px solid #FFB000;outline-offset:6px}
+/* Qui vous reçoit : polaroïds */
+#rdv .kst2{position:relative;height:300px;margin-top:4px}
+#rdv .kpol{position:absolute;top:16px;width:170px;padding:9px 9px 0;background:#FFFFFF;border:2px solid #1E2A44;box-shadow:4px 4px 0 #1E2A44;box-sizing:border-box;transition:all .55s cubic-bezier(.2,1.3,.4,1)}
+#rdv .kpol img{display:block;width:100%;height:160px;object-fit:cover;object-position:50% 20%;border:2px solid #1E2A44;box-sizing:border-box}
+#rdv .kpol .hand{display:block;text-align:center;font-family:'Gochi Hand',cursive;line-height:1;font-size:23px;padding:7px 0 9px}
+#rdv .ktape{position:absolute;left:50%;top:-13px;width:76px;height:22px;margin-left:-38px;background:rgba(255,226,154,.9);border:2px solid #1E2A44;transform:rotate(-4deg)}
+#rdv .ksay{font-family:'Gochi Hand',cursive;line-height:1;font-size:27px;min-height:34px}
+@media (prefers-reduced-motion: reduce){#rdv .kpol{transition:none}}
+@media (max-width:479px){#rdv .kpol{width:140px}#rdv .kpol img{height:130px}#rdv .kst2{height:250px}}
+/* Calendly intégré */
+#rdv .cal-box{gap:10px !important;padding:12px !important}
+#rdv .cal-if{display:block;width:100%;height:700px;border:0;border-radius:10px;background:#FFFFFF}
+#rdv .cal-alt{font-size:14px;font-weight:700;color:#4A5670}
+/* « Votre logo ? » : même style que « Le prochain cas client, c’est vous ? » */
+#confiance .klg.ylg{height:112px;box-sizing:border-box;border:2px dashed #1E2A44 !important;border-radius:14px;background:transparent !important;box-shadow:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:#1E2A44;transition:background-color .2s ease}
+#confiance .klg.ylg:hover{background:#FFF3D1 !important;transform:none;box-shadow:none}
+#confiance .ylg-pl{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#1E2A44;color:#FFFFFF;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;font-weight:800;line-height:1}
+#confiance .ylg-t{font-family:'Gochi Hand',cursive;font-size:22px;line-height:1.1}
+</style>
 </head>
 <body>
 <div id="dc-root">
@@ -705,7 +728,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <a class="nl" href="/linkedin">LinkedIn</a>
 <a class="nl" href="/cas-clients" style="background: #FFE29A">Cas clients</a>
 <a class="nl" href="/agence">L’agence</a>
-<a class="nl" href="/contact">Contact</a>
+<a class="nl" href="/ressources">Ressources</a><a class="nl" href="/contact">Contact</a>
 </nav>
 <div style="flex: 1 1 0; display: flex; justify-content: flex-end"><a class="btn b-a pill" href="/contact" style="min-height: 48px; white-space: nowrap"><span class="live" aria-hidden="true" style="background: #FFFFFF"></span>Prendre rendez-vous</a></div>
 </div>
@@ -809,8 +832,12 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <div class="fintro">
 <h2 id="rdv-h" class="giant h2s rdv-t">On prend<br><span class="hlw">un café</span>&nbsp;?</h2>
 <p style="margin:0;max-width:38ch;font-size:19px;font-weight:600">Prenez rendez-vous pour échanger avec nous !<br>Gratuit et sans engagement.</p>
-<ol class="steps"><li class="on"><span>1</span>Vos infos</li><li class=""><span>2</span>Votre créneau</li></ol>
-<div style="display:flex;align-items:center;gap:14px;margin-top:6px"><span style="display:flex"><span class="sph" style="width:56px;height:56px"><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="Kelian"></span><span class="sph" style="width:56px;height:56px;margin-left:-14px"><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="Robin"></span></span><span class="hand" style="font-size:24px">Kelian et Robin,<br>de l’autre côté de l’écran</span></div>
+<ol class="steps"><li class="on"><span>1</span>Vos infos</li><li class=""><span>2</span>Votre créneau avec Robin</li></ol>
+<div class="kst2" aria-live="polite">
+<div class="kpol" style="left:300px;transform:rotate(15deg) scale(0.72);z-index:1;filter:grayscale(1);opacity:0.55"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
+<div class="kpol" style="left:90px;transform:rotate(-2deg) scale(1.12);z-index:3;filter:grayscale(0);opacity:1"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
+</div>
+<span class="hand ksay">C’est Robin qui vous sert le café !</span>
 <div class="motiv-row" style="padding: 0 4px; display: flex; align-items: center; gap: 24px">
 <div style="flex: 1; min-width: 0">
 <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap"><label for="motiv" class="kick">Votre niveau de motivation ?</label><span class="disp" style="font-size: 24px">Curieux</span></div>
@@ -830,7 +857,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <div class="fld" role="group" aria-labelledby="f-presta"><span class="lg" id="f-presta">Ce qui vous intéresse</span>
 <div class="prz"><button type="button" class="pz zg" aria-pressed="true"><span class="dot2" aria-hidden="true"></span>Google Ads</button><button type="button" class="pz zl" aria-pressed="false"><span class="dot2" aria-hidden="true"></span>LinkedIn</button><button type="button" class="pz zi" aria-pressed="false"><span class="dot2" aria-hidden="true"></span>Je ne sais pas encore</button></div></div>
 <div class="fld"><label for="f-msg">Un mot sur votre activité <span class="opt">(facultatif, même court ça nous va)</span></label><textarea id="f-msg" class="inp" style="min-height:96px" placeholder="Ex. : cabinet de 5 personnes à Lyon, on veut plus de rendez-vous…"></textarea></div>
-<div class="fsend"><span class="mono" style="font-size:12px;color:#4A5670;max-width:34ch"><span class="req">*</span> Champs obligatoires. Vos infos servent uniquement à vous répondre. <a href="/confidentialite" style="color:inherit;text-decoration:underline">En savoir plus</a></span><button type="button" class="btn b-a pill">Continuer, choisir mon créneau <span aria-hidden="true">→</span></button></div>
+<div class="fsend"><span class="mono" style="font-size:12px;color:#4A5670;max-width:34ch"><span class="req">*</span> Champs obligatoires. Vos infos servent uniquement à vous répondre. <a href="/confidentialite" style="color:inherit;text-decoration:underline">En savoir plus</a></span><button type="button" class="btn b-a pill">Choisir mon créneau avec Robin<span aria-hidden="true">→</span></button></div>
 <p class="err" role="status"></p>
 
 
@@ -851,10 +878,10 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <div class="fl" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; padding-bottom: 48px">
 <div><p style="margin: 0; font-weight: 600; color: #C9D3E3; max-width: 26ch">Agence d’acquisition Google Ads &amp; LinkedIn à Lyon.</p></div>
 <div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">OFFRES</p><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a></div>
-<div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">KORTADO</p><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a></div>
+<div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">KORTADO</p><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a></div>
 <div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">CONTACT</p><a href="/contact">Réserver un appel</a><a href="mailto:contact@kortado.fr">contact@kortado.fr</a><a href="/contact">5 allée des Tilleuls, 69570 Dardilly</a></div>
 </div>
-<p aria-hidden="true" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(80px, 17vw, 250px); font-weight: 800; letter-spacing: -0.06em; line-height: .8">kortado<span style="color: #FFB000">.</span></p>
+<a class="flogo" href="/" aria-label="Kortado, retour à l’accueil" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(80px, 17vw, 250px); font-weight: 800; letter-spacing: -0.06em; line-height: .8">kortado<span style="color: #FFB000">.</span></a>
 <div style="margin-top: 40px; padding-top: 22px; border-top: 2px solid #FFFFFF; display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; font-size: 14px; font-weight: 600"><span>© 2026 Kortado · Lyon · <a href="/mentions-legales" style="color:inherit">Mentions légales</a> · <a href="/confidentialite" style="color:inherit">Politique de confidentialité</a> · <a href="#cookies" style="color:inherit">Gérer mes cookies</a></span><span class="mono" style="color: #FFB000">FAIT AVEC BEAUCOUP DE CAFÉ</span></div>
 </div>
 </footer>
@@ -874,7 +901,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <a class="nl" href="/linkedin">LinkedIn</a>
 <a class="nl" href="/cas-clients" style="background: #FFE29A">Cas clients</a>
 <a class="nl" href="/agence">L’agence</a>
-<a class="nl" href="/contact">Contact</a>
+<a class="nl" href="/ressources">Ressources</a><a class="nl" href="/contact">Contact</a>
 </nav>
 <div style="flex: 1 1 0; display: flex; justify-content: flex-end"><a class="btn b-a pill" href="/contact" style="min-height: 48px; white-space: nowrap"><span class="live" aria-hidden="true" style="background: #FFFFFF"></span>Prendre rendez-vous</a></div>
 </div>
@@ -978,8 +1005,12 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <div class="fintro">
 <h2 id="rdv-h" class="giant h2s rdv-t">On prend<br><span class="hlw">un café</span>&nbsp;?</h2>
 <p style="margin:0;max-width:38ch;font-size:19px;font-weight:600">Prenez rendez-vous pour échanger avec nous !<br>Gratuit et sans engagement.</p>
-<ol class="steps"><li class="{{st1}}"><span>1</span>Vos infos</li><li class="{{st2}}"><span>2</span>Votre créneau</li></ol>
-<div style="display:flex;align-items:center;gap:14px;margin-top:6px"><span style="display:flex"><span class="sph" style="width:56px;height:56px"><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="Kelian"></span><span class="sph" style="width:56px;height:56px;margin-left:-14px"><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="Robin"></span></span><span class="hand" style="font-size:24px">Kelian et Robin,<br>de l’autre côté de l’écran</span></div>
+<ol class="steps"><li class="{{st1}}"><span>1</span>Vos infos</li><li class="{{st2}}"><span>2</span>{{step2Txt}}</li></ol>
+<div class="kst2" aria-live="polite">
+<div class="kpol" style="{{polK}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
+<div class="kpol" style="{{polR}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
+</div>
+<span class="hand ksay">{{polSay}}</span>
 <div class="motiv-row" style="padding: 0 4px; display: flex; align-items: center; gap: 24px">
 <div style="flex: 1; min-width: 0">
 <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap"><label for="motiv" class="kick">Votre niveau de motivation ?</label><span class="disp" style="font-size: 24px">{{motivTxt}}</span></div>
@@ -999,12 +1030,12 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <div class="fld" role="group" aria-labelledby="f-presta"><span class="lg" id="f-presta">Ce qui vous intéresse</span>
 <div class="prz"><button type="button" class="pz zg" aria-pressed="{{pr.g}}" onClick="{{onPz.g}}"><span class="dot2" aria-hidden="true"></span>Google Ads</button><button type="button" class="pz zl" aria-pressed="{{pr.li}}" onClick="{{onPz.li}}"><span class="dot2" aria-hidden="true"></span>LinkedIn</button><button type="button" class="pz zi" aria-pressed="{{pr.idk}}" onClick="{{onPz.idk}}"><span class="dot2" aria-hidden="true"></span>Je ne sais pas encore</button></div></div>
 <div class="fld"><label for="f-msg">Un mot sur votre activité <span class="opt">(facultatif, même court ça nous va)</span></label><textarea id="f-msg" class="inp" style="min-height:96px" placeholder="Ex. : cabinet de 5 personnes à Lyon, on veut plus de rendez-vous…"></textarea></div>
-<div class="fsend"><span class="mono" style="font-size:12px;color:#4A5670;max-width:34ch"><span class="req">*</span> Champs obligatoires. Vos infos servent uniquement à vous répondre. <a href="/confidentialite" style="color:inherit;text-decoration:underline">En savoir plus</a></span><button type="button" class="btn b-a pill" onClick="{{next}}">Continuer, choisir mon créneau <span aria-hidden="true">→</span></button></div>
+<div class="fsend"><span class="mono" style="font-size:12px;color:#4A5670;max-width:34ch"><span class="req">*</span> Champs obligatoires. Vos infos servent uniquement à vous répondre. <a href="/confidentialite" style="color:inherit;text-decoration:underline">En savoir plus</a></span><button type="button" class="btn b-a pill" onClick="{{next}}">{{ctaTxt}} <span aria-hidden="true">→</span></button></div>
 <p class="err" role="status">{{err}}</p>
 </sc-if>
 <sc-if value="{{showCal}}" hint-placeholder-val="{{ false }}">
 <div class="calhd"><span class="sph" style="width:64px;height:64px"><img loading="lazy" decoding="async" src="{{calImg}}" alt=""></span><span><b>{{calTitle}}</b><span class="s">{{calSub}}</span></span><span class="tag" style="background:{{calBg}}">{{calTag}}</span></div>
-<div class="cal-box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg><strong style="font-size:20px">{{calPh}}</strong><span style="color:#4A5670;font-weight:500">25 minutes, en visio ou autour d’un vrai café à Lyon.</span><a class="btn pill" href="{{calUrl}}" target="_blank" rel="noopener" style="background:#FFB000;color:#1E2A44;min-height:48px">Choisir mon créneau <span aria-hidden="true">↗</span></a></div>
+<div class="cal-box"><span style="color:#4A5670;font-weight:500">25 minutes, en visio ou autour d’un vrai café à Lyon.</span><iframe class="cal-if" src="{{calEmbed}}" title="Choisir un créneau avec Kortado" loading="lazy"></iframe><a class="cal-alt" href="{{calUrl}}" target="_blank" rel="noopener">Le calendrier ne s’affiche pas ? Ouvrir dans un nouvel onglet <span aria-hidden="true">↗</span></a></div>
 <button type="button" class="backbtn" onClick="{{prev}}">← Modifier mes infos</button>
 </sc-if>
 <img loading="lazy" decoding="async" src="/images/tasse.png" alt="" class="fcup cup">
@@ -1024,10 +1055,10 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <div class="fl" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; padding-bottom: 48px">
 <div><p style="margin: 0; font-weight: 600; color: #C9D3E3; max-width: 26ch">Agence d’acquisition Google Ads &amp; LinkedIn à Lyon.</p></div>
 <div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">OFFRES</p><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a></div>
-<div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">KORTADO</p><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a></div>
+<div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">KORTADO</p><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a></div>
 <div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">CONTACT</p><a href="/contact">Réserver un appel</a><a href="mailto:contact@kortado.fr">contact@kortado.fr</a><a href="/contact">5 allée des Tilleuls, 69570 Dardilly</a></div>
 </div>
-<p aria-hidden="true" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(80px, 17vw, 250px); font-weight: 800; letter-spacing: -0.06em; line-height: .8">kortado<span style="color: #FFB000">.</span></p>
+<a class="flogo" href="/" aria-label="Kortado, retour à l’accueil" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(80px, 17vw, 250px); font-weight: 800; letter-spacing: -0.06em; line-height: .8">kortado<span style="color: #FFB000">.</span></a>
 <div style="margin-top: 40px; padding-top: 22px; border-top: 2px solid #FFFFFF; display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; font-size: 14px; font-weight: 600"><span>© 2026 Kortado · Lyon · <a href="/mentions-legales" style="color:inherit">Mentions légales</a> · <a href="/confidentialite" style="color:inherit">Politique de confidentialité</a> · <a href="#cookies" style="color:inherit">Gérer mes cookies</a></span><span class="mono" style="color: #FFB000">FAIT AVEC BEAUCOUP DE CAFÉ</span></div>
 </div>
 </footer>
@@ -1049,7 +1080,16 @@ class Component extends DCLogic {
         idk: { img: '/images/photos/duo.jpg', title: 'Un café avec Robin et Kelian', sub: 'Pour faire le tour de votre acquisition', tag: 'Les deux', bg: '#FFE29A', ph: 'Choisissez votre créneau', url: 'https://calendly.com/kelian-ventes/rv-decouverte' }
       };
       const c = C[s.presta || 'idk'];
-      return { pr, onPz, err: s.err || '', showForm: s.step === 1, showCal: s.step === 2, st1: s.step === 1 ? 'on' : '', st2: s.step === 2 ? 'on' : '',
+      const kk = (s.presta === 'g' || s.presta === 'li') ? s.presta : 'idk';
+      const NM = { g: 'Robin', li: 'Kelian' };
+      const POS = { idk: { K: [20, -7, 1, 1, 0], R: [190, 6, 1, 2, 0] }, g: { K: [300, 15, .72, 1, 1], R: [90, -2, 1.12, 3, 0] }, li: { K: [90, -2, 1.12, 3, 0], R: [300, 15, .72, 1, 1] } };
+      const pst = (v) => 'left:' + v[0] + 'px;transform:rotate(' + v[1] + 'deg) scale(' + v[2] + ');z-index:' + v[3] + ';filter:grayscale(' + v[4] + ');opacity:' + (v[4] ? .55 : 1);
+      return { pr, onPz,
+        polK: pst(POS[kk].K), polR: pst(POS[kk].R),
+        polSay: kk === 'idk' ? 'Vous hésitez ? On sera deux autour du café.' : 'C’est ' + NM[kk] + ' qui vous sert le café !',
+        step2Txt: kk === 'idk' ? 'Votre créneau' : 'Votre créneau avec ' + NM[kk],
+        ctaTxt: kk === 'idk' ? 'Continuer, choisir mon créneau' : 'Choisir mon créneau avec ' + NM[kk],
+        err: s.err || '', showForm: s.step === 1, showCal: s.step === 2, st1: s.step === 1 ? 'on' : '', st2: s.step === 2 ? 'on' : '',
         next: () => {
           let missing = false, badMail = false;
           ['f-prenom', 'f-nom', 'f-mail'].forEach(id => { const el = document.getElementById(id); if (!el) return; const v = (el.value || '').trim(); let bad = !v; if (!v) missing = true; if (id === 'f-mail' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { bad = true; badMail = true; } el.setAttribute('aria-invalid', bad ? 'true' : 'false'); });
@@ -1058,7 +1098,7 @@ class Component extends DCLogic {
           return s.presta ? (window.kRdv(s.presta), this.setState({ step: 2, err: '' })) : this.setState({ err: 'Dites-nous juste ce qui vous intéresse, même « je ne sais pas encore ».' });
         },
         prev: () => this.setState({ step: 1 }),
-        calImg: c.img, calTitle: c.title, calSub: c.sub, calTag: c.tag, calBg: c.bg, calPh: c.ph, calUrl: c.url };
+        calImg: c.img, calTitle: c.title, calSub: c.sub, calTag: c.tag, calBg: c.bg, calPh: c.ph, calUrl: c.url, calEmbed: c.url + '?embed_domain=kortado.fr&embed_type=Inline&hide_gdpr_banner=1' };
     };
 
   }

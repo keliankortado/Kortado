@@ -5,3 +5,10 @@
   for = "/ressources/*"
   [headers.values]
     X-Robots-Tag = "noindex"
+
+# Page « Ressources » (le dossier ressources/ contient les PDF)
+[[redirects]]
+  from = "/ressources"
+  to = "/ressources.html"
+  status = 200
+  force = true

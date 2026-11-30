@@ -414,6 +414,29 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 .upd{font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;letter-spacing:.04em;color:#4A5670}
 @media (max-width:1023px){.legal,.ids{grid-template-columns:minmax(0,1fr)}.toc{position:static}.ldoc{padding:28px 22px}.idc dl{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+/* Lot 30 nov. 2026 */
+/* Gros logo du pied de page cliquable */
+.flogo{display:block;width:fit-content;color:#FFFFFF;text-decoration:none;transition:color .15s ease}.flogo span{display:inline-block;transition:transform .2s ease}.flogo:hover{color:#FFB000}.flogo:hover span{transform:translateX(10px)}.flogo:focus-visible{outline:3px solid #FFB000;outline-offset:6px}
+/* Qui vous reçoit : polaroïds */
+#rdv .kst2{position:relative;height:300px;margin-top:4px}
+#rdv .kpol{position:absolute;top:16px;width:170px;padding:9px 9px 0;background:#FFFFFF;border:2px solid #1E2A44;box-shadow:4px 4px 0 #1E2A44;box-sizing:border-box;transition:all .55s cubic-bezier(.2,1.3,.4,1)}
+#rdv .kpol img{display:block;width:100%;height:160px;object-fit:cover;object-position:50% 20%;border:2px solid #1E2A44;box-sizing:border-box}
+#rdv .kpol .hand{display:block;text-align:center;font-family:'Gochi Hand',cursive;line-height:1;font-size:23px;padding:7px 0 9px}
+#rdv .ktape{position:absolute;left:50%;top:-13px;width:76px;height:22px;margin-left:-38px;background:rgba(255,226,154,.9);border:2px solid #1E2A44;transform:rotate(-4deg)}
+#rdv .ksay{font-family:'Gochi Hand',cursive;line-height:1;font-size:27px;min-height:34px}
+@media (prefers-reduced-motion: reduce){#rdv .kpol{transition:none}}
+@media (max-width:479px){#rdv .kpol{width:140px}#rdv .kpol img{height:130px}#rdv .kst2{height:250px}}
+/* Calendly intégré */
+#rdv .cal-box{gap:10px !important;padding:12px !important}
+#rdv .cal-if{display:block;width:100%;height:700px;border:0;border-radius:10px;background:#FFFFFF}
+#rdv .cal-alt{font-size:14px;font-weight:700;color:#4A5670}
+/* « Votre logo ? » : même style que « Le prochain cas client, c’est vous ? » */
+#confiance .klg.ylg{height:112px;box-sizing:border-box;border:2px dashed #1E2A44 !important;border-radius:14px;background:transparent !important;box-shadow:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:#1E2A44;transition:background-color .2s ease}
+#confiance .klg.ylg:hover{background:#FFF3D1 !important;transform:none;box-shadow:none}
+#confiance .ylg-pl{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#1E2A44;color:#FFFFFF;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;font-weight:800;line-height:1}
+#confiance .ylg-t{font-family:'Gochi Hand',cursive;font-size:22px;line-height:1.1}
+</style>
 </head>
 <body>
 <div id="dc-root">
@@ -428,7 +451,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <a class="nl" href="/linkedin">LinkedIn</a>
 <a class="nl" href="/cas-clients">Cas clients</a>
 <a class="nl" href="/agence">L’agence</a>
-<a class="nl" href="/contact">Contact</a>
+<a class="nl" href="/ressources">Ressources</a><a class="nl" href="/contact">Contact</a>
 </nav>
 <div style="flex: 1 1 0; display: flex; justify-content: flex-end"><a class="btn b-a pill" href="/contact" style="min-height: 48px; white-space: nowrap"><span class="live" aria-hidden="true" style="background: #FFFFFF"></span>Prendre rendez-vous</a></div>
 </div>
@@ -473,10 +496,10 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <div class="fl" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; padding-bottom: 48px">
 <div><p style="margin: 0; font-weight: 600; color: #C9D3E3; max-width: 26ch">Agence d’acquisition Google Ads &amp; LinkedIn à Lyon.</p></div>
 <div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">OFFRES</p><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a></div>
-<div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">KORTADO</p><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a></div>
+<div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">KORTADO</p><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a></div>
 <div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">CONTACT</p><a href="/contact">Réserver un appel</a><a href="mailto:contact@kortado.fr">contact@kortado.fr</a><a href="/contact">5 allée des Tilleuls, 69570 Dardilly</a></div>
 </div>
-<p aria-hidden="true" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(80px, 17vw, 250px); font-weight: 800; letter-spacing: -0.06em; line-height: .8">kortado<span style="color: #FFB000">.</span></p>
+<a class="flogo" href="/" aria-label="Kortado, retour à l’accueil" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(80px, 17vw, 250px); font-weight: 800; letter-spacing: -0.06em; line-height: .8">kortado<span style="color: #FFB000">.</span></a>
 <div style="margin-top: 40px; padding-top: 22px; border-top: 2px solid #FFFFFF; display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; font-size: 14px; font-weight: 600"><span style="display:flex;flex-wrap:wrap;gap:6px 16px">© 2026 Kortado · Lyon<a href="/mentions-legales" style="color:#FFFFFF">Mentions légales</a><a href="/confidentialite" style="color:#FFFFFF">Politique de confidentialité</a><a href="#cookies" style="color:#FFFFFF">Gérer mes cookies</a></span><span class="mono" style="color: #FFB000">FAIT AVEC BEAUCOUP DE CAFÉ</span></div>
 </div>
 </footer>
@@ -496,7 +519,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <a class="nl" href="/linkedin">LinkedIn</a>
 <a class="nl" href="/cas-clients">Cas clients</a>
 <a class="nl" href="/agence">L’agence</a>
-<a class="nl" href="/contact">Contact</a>
+<a class="nl" href="/ressources">Ressources</a><a class="nl" href="/contact">Contact</a>
 </nav>
 <div style="flex: 1 1 0; display: flex; justify-content: flex-end"><a class="btn b-a pill" href="/contact" style="min-height: 48px; white-space: nowrap"><span class="live" aria-hidden="true" style="background: #FFFFFF"></span>Prendre rendez-vous</a></div>
 </div>
@@ -541,10 +564,10 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <div class="fl" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; padding-bottom: 48px">
 <div><p style="margin: 0; font-weight: 600; color: #C9D3E3; max-width: 26ch">Agence d’acquisition Google Ads &amp; LinkedIn à Lyon.</p></div>
 <div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">OFFRES</p><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a></div>
-<div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">KORTADO</p><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a></div>
+<div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">KORTADO</p><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a></div>
 <div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7">CONTACT</p><a href="/contact">Réserver un appel</a><a href="mailto:contact@kortado.fr">contact@kortado.fr</a><a href="/contact">5 allée des Tilleuls, 69570 Dardilly</a></div>
 </div>
-<p aria-hidden="true" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(80px, 17vw, 250px); font-weight: 800; letter-spacing: -0.06em; line-height: .8">kortado<span style="color: #FFB000">.</span></p>
+<a class="flogo" href="/" aria-label="Kortado, retour à l’accueil" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(80px, 17vw, 250px); font-weight: 800; letter-spacing: -0.06em; line-height: .8">kortado<span style="color: #FFB000">.</span></a>
 <div style="margin-top: 40px; padding-top: 22px; border-top: 2px solid #FFFFFF; display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; font-size: 14px; font-weight: 600"><span style="display:flex;flex-wrap:wrap;gap:6px 16px">© 2026 Kortado · Lyon<a href="/mentions-legales" style="color:#FFFFFF">Mentions légales</a><a href="/confidentialite" style="color:#FFFFFF">Politique de confidentialité</a><a href="#cookies" style="color:#FFFFFF">Gérer mes cookies</a></span><span class="mono" style="color: #FFB000">FAIT AVEC BEAUCOUP DE CAFÉ</span></div>
 </div>
 </footer>

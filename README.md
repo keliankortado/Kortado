@@ -12,6 +12,7 @@ Site de l’agence Kortado (Google Ads & LinkedIn, Lyon), hébergé sur Netlify 
 | agence.html | /agence |
 | cas-clients.html | /cas-clients |
 | contact.html | /contact |
+| ressources.html | /ressources (guides et méthodes ; pour ajouter une ressource, une entrée de plus dans la liste `R` du script) |
 | cas-paul.html, cas-clement.html, cas-spa.html, cas-team-building-rse.html, cas-recyclage.html | études de cas |
 | mentions-legales.html, confidentialite.html | pages légales |
 | guide-linkedin.html, merci-guide.html | lead magnet « Vole ma méthode LinkedIn » (formulaire puis page de téléchargement) |
