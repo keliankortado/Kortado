@@ -32,6 +32,11 @@
 
   charger(COOKIEYES, 'cookieyes');
 
+  // Le site ne définit pas de police globale : on donne au bandeau CookieYes la police du site.
+  var css = document.createElement('style');
+  css.textContent = '[class*="cky-"],[class*="cky-"] *{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif!important}';
+  document.head.appendChild(css);
+
   gtag('js', new Date());
   gtag('config', GA_ID);
   charger('https://www.googletagmanager.com/gtag/js?id=' + GA_ID);
