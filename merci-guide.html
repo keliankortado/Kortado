@@ -82,7 +82,7 @@ h1{margin:0;font-weight:800;letter-spacing:-0.05em;line-height:1.02;font-size:cl
 /* Lot mobile */
 .mnav{display:none}
 @media (max-width:1023px){
-html{zoom:1 !important}
+html{zoom:.88 !important}
 .mnav{display:block;order:3;flex:none;margin-left:4px}
 .mnav>summary{list-style:none;cursor:pointer;width:46px;height:46px;border:2px solid #1E2A44;border-radius:12px;background:#FFFFFF;box-shadow:3px 3px 0 #1E2A44;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;box-sizing:border-box}
 .mnav>summary::-webkit-details-marker{display:none}
@@ -112,6 +112,32 @@ header .btn{min-height:44px !important;padding:0 14px !important;font-size:14px 
 section[aria-labelledby="hero-h"] p.p3,.chero p.sub{font-size:17px !important}
 footer span a{display:inline-block;padding:8px 0}
 .fl a{line-height:2.6 !important}
+}
+/* Mobile v2 : tout un peu plus petit, formulaire compact */
+@media (max-width:1023px){
+.stk,.hx-note{display:none !important}
+h2.giant,#rdv .h2s{font-size:clamp(32px,9.5vw,42px) !important;line-height:1 !important}
+.tt,.hx-t,.chero h1,.hero h1,h1.giant,h1.p2{font-size:clamp(38px,11vw,48px) !important}
+#rdv .kst2{height:210px}
+#rdv .kpol{width:128px;padding:7px 7px 0}
+#rdv .kpol img{height:118px}
+#rdv .kpol .hand{font-size:18px;padding:5px 0 7px}
+#rdv .ktape{width:60px;height:18px;margin-left:-30px;top:-10px}
+#rdv .ksay{font-size:22px;min-height:0}
+#rdv .fintro{gap:14px}
+#rdv .steps li{padding:6px 12px 6px 6px;font-size:14px}
+#rdv .steps li span{width:24px;height:24px}
+#rdv .form{gap:14px !important;padding:20px 16px 18px !important}
+#rdv .box{min-height:0 !important}
+#rdv .row2{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:10px}
+#rdv .fld{gap:5px}
+#rdv .fld label,#rdv .fld .lg{font-size:11px}
+#rdv .inp{min-height:44px !important;font-size:15px !important;padding:0 12px !important;border-radius:10px}
+#rdv textarea.inp{min-height:64px !important;padding:10px 12px !important}
+#rdv .prz{gap:8px}
+#rdv .pz{min-height:40px;font-size:14px;padding:0 12px}
+#rdv .fsend{gap:10px}
+#rdv .fsend .btn{min-height:50px}
 }
 /* Agenda Calendly : affiché après accord */
 #rdv .cal-gate{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:240px;padding:20px;text-align:center}
