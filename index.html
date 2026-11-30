@@ -377,6 +377,45 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 #confiance .ylg-pl{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#1E2A44;color:#FFFFFF;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;font-weight:800;line-height:1}
 #confiance .ylg-t{font-family:'Gochi Hand',cursive;font-size:22px;line-height:1.1}
 </style>
+<style>
+/* Lot mobile */
+.mnav{display:none}
+@media (max-width:1023px){
+html{zoom:1 !important}
+.mnav{display:block;order:3;flex:none;margin-left:4px}
+.mnav>summary{list-style:none;cursor:pointer;width:46px;height:46px;border:2px solid #1E2A44;border-radius:12px;background:#FFFFFF;box-shadow:3px 3px 0 #1E2A44;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;box-sizing:border-box}
+.mnav>summary::-webkit-details-marker{display:none}
+.mnav>summary:focus-visible{outline:3px solid #2F6FD6;outline-offset:3px}
+.mnav>summary i{display:block;width:20px;height:2.5px;border-radius:2px;background:#1E2A44;transition:transform .2s ease,opacity .2s ease}
+.mnav[open]>summary i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.mnav[open]>summary i:nth-child(2){opacity:0}
+.mnav[open]>summary i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.mnav-p{position:absolute;left:0;right:0;top:100%;background:#FCFBF8;border-bottom:2px solid #1E2A44;box-shadow:0 10px 0 rgba(30,42,68,.12);display:flex;flex-direction:column;padding:6px 0 10px;z-index:30}
+.mnav-p a{display:block;padding:14px 22px;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;font-weight:800;letter-spacing:-0.02em;color:#1E2A44;text-decoration:none;border-bottom:1px dashed rgba(30,42,68,.22)}
+.mnav-p a:last-child{border-bottom:0}
+.mnav-p a[aria-current]{background:#FFE29A}
+header>div,.hd-in{padding:12px 16px !important;gap:8px !important}
+header .live{display:none !important}
+header a[aria-label="Kortado, accueil"]{font-size:32px !important}
+header .btn{min-height:44px !important;padding:0 14px !important;font-size:14px !important;white-space:nowrap}
+#faq .g2{grid-template-columns:minmax(0,1fr) !important;gap:20px !important}
+#faq .g2>div:first-child:not(.cell){padding:0 !important}
+#faq .g2>.cell:first-child{padding:56px 20px 4px !important}
+#rdv .motiv-row{display:none !important}
+#rdv .fsend .btn{width:100%;justify-content:center;font-size:16px !important;padding:0 18px !important;min-height:54px}
+.eng-note.eng-below{position:static !important;margin:22px 0 0 !important}
+#rdv .form{padding:26px 20px 22px !important}
+#rdv .steps{flex-wrap:wrap}
+#rdv .steps li{white-space:nowrap}
+#rdv .fsend .btn{font-size:15px !important}
+section[aria-labelledby="hero-h"] p.p3,.chero p.sub{font-size:17px !important}
+footer span a{display:inline-block;padding:8px 0}
+.fl a{line-height:2.6 !important}
+}
+/* Agenda Calendly : affiché après accord */
+#rdv .cal-gate{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:240px;padding:20px;text-align:center}
+#rdv .cal-gate span{color:#4A5670;font-weight:500;max-width:36ch}
+</style>
 </head>
 <body>
 <div id="dc-root">
@@ -386,6 +425,7 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <header style="position: sticky; top: 0; z-index: 20; background: #FCFBF8; border-bottom: 2px solid #1E2A44">
 <div style="max-width: none; margin: 0; padding: 20px 44px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px">
 <div style="flex: 1 1 0; display: flex"><a href="#top" aria-label="Kortado, accueil" style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -0.045em; text-decoration: none; line-height: 1">kortado<span style="color: #FFB000">.</span></a></div>
+<details class="mnav"><summary aria-label="Menu"><i></i><i></i><i></i></summary><nav class="mnav-p" aria-label="Menu mobile"><a href="/" aria-current="page">Accueil</a><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a><a href="/contact">Contact</a></nav></details>
 <nav aria-label="Navigation principale" class="nav navl">
 <a class="nl" href="/google-ads">Google Ads</a>
 <a class="nl" href="/linkedin">LinkedIn</a>
@@ -407,7 +447,7 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 
 <div class="frame" style="padding: 64px 40px 128px">
 <div style="display: flex; flex-direction: column; gap: 22px; align-items: center; text-align: center; position: relative">
-<img class="sticker-img bob" src="/images/sticker-graphique-etoile.png" alt="" style="left: 114px; width: 162px; --r: -6deg; position: absolute; top: 349px; height: 173px; object-fit: cover; object-position: 0% 50%">
+<img class="sticker-img bob" src="/images/sticker-graphique-etoile.webp" alt="" style="left: 114px; width: 162px; --r: -6deg; position: absolute; top: 349px; height: 173px; object-fit: cover; object-position: 0% 50%">
 
 <span class="hand p1" style="display: inline-flex; align-items: center; gap: 8px"><span>Made In Lyon</span> <svg width="26" height="24" viewBox="0 0 24 22" aria-label="aimer"><path d="M12 21 C5 15 1 11 1 6.5 C1 3.5 3.5 1 6.5 1 C8.6 1 10.6 2.2 12 4 C13.4 2.2 15.4 1 17.5 1 C20.5 1 23 3.5 23 6.5 C23 11 19 15 12 21 Z" fill="#FFB000" stroke="#1E2A44" stroke-width="1.8"></path></svg></span>
 <h1 id="hero-h" class="tt p2">L’agence&nbsp;<span class="tchip" style="background: rgb(255, 255, 255); transform: rotate(-2deg)">Google Ads &amp; LinkedIn</span> qui accélère votre <span class="hlw">croissance</span></h1>
@@ -425,18 +465,18 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <div class="g3" style="gap: 28px">
 <a class="card porte2 tilt tl" href="/google-ads" style="background: #FFFFFF">
 <span class="tag" style="align-self: flex-start">Avec Robin</span>
-<span class="ph" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt=""></span>
+<span class="ph" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/photos/robin.webp" alt=""></span>
 <span style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px"><span><span style="display: block; color: #4A5670; font-weight: 600">Mon budget Ads ne rapporte pas ?</span><span style="display: block; margin-top: 4px; font-size: 34px; font-weight: 800; letter-spacing: -0.04em; line-height: 1">Google Ads</span></span><span class="play" aria-hidden="true">↗</span></span>
 </a>
 <a class="card porte2 tilt tr" href="/linkedin" style="background: #D6E8FF">
 <span class="tag" style="align-self: flex-start">Avec Kelian</span>
-<span class="ph" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt=""></span>
+<span class="ph" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/photos/kelian.webp" alt=""></span>
 <span style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px"><span><span style="display: block; color: rgb(74, 86, 112); font-weight: 600">Mon LinkedIn ne me sert à rien ?</span><span style="display: block; margin-top: 4px; font-size: 34px; font-weight: 800; letter-spacing: -0.04em; line-height: 1">Stratégie LinkedIn</span></span><span class="play" aria-hidden="true">↗</span></span>
 </a>
 <a class="card porte2 tilt tl" href="#rdv" style="background: #FFF3D1">
 <span class="badge" style="right: -14px; bottom: 84px; transform: rotate(8deg)">Offert</span>
 <span class="tag" style="align-self: flex-start">Avec nous deux</span>
-<span class="cup" aria-hidden="true" style="position: absolute; top: 14px; right: 5px; width: 163px; height: 129px"><img loading="lazy" decoding="async" src="/images/sticker-le-cool.png" alt="Sticker Kortado : Le cool" style="max-width:88%;max-height:270px;display:block"></span>
+<span class="cup" aria-hidden="true" style="position: absolute; top: 14px; right: 5px; width: 163px; height: 129px"><img loading="lazy" decoding="async" src="/images/sticker-le-cool.webp" alt="Sticker Kortado : Le cool" style="max-width:88%;max-height:270px;display:block"></span>
 <span style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px"><span><span style="display: block; color: #4A5670; font-weight: 600">On discute de vos besoins</span><span style="display: block; margin-top: 4px; font-size: 34px; font-weight: 800; letter-spacing: -0.04em; line-height: 1">Un café ?</span></span><span class="play" aria-hidden="true">↗</span></span>
 </a>
 </div>
@@ -462,7 +502,7 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <figure style="margin: 0; position: relative">
 
 <div class="card tilt tl" style="padding: 14px; position: relative">
-<div style="aspect-ratio: 4 / 3; border: 2px solid #1E2A44; border-radius: 10px; overflow: hidden; background: #FFFFFF"><img loading="lazy" decoding="async" src="/images/photos/duo.jpg" alt="Robin Vincent et Kelian Mercier, fondateurs de Kortado, accoudés à une rambarde" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block"></div>
+<div style="aspect-ratio: 4 / 3; border: 2px solid #1E2A44; border-radius: 10px; overflow: hidden; background: #FFFFFF"><img loading="lazy" decoding="async" src="/images/photos/duo.webp" alt="Robin Vincent et Kelian Mercier, fondateurs de Kortado, accoudés à une rambarde" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block"></div>
 <figcaption style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 6px 4px; font-weight: 800"><span>Robin &amp; Kelian, à Lyon</span><span class="tag" style="background: #FFB000">Fondateurs de Kortado</span></figcaption>
 </div>
 </figure>
@@ -471,8 +511,8 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <h2 id="eq-h" class="giant" style="font-size: 65px">Une agence. <br>Deux spécialistes. <span class="hl" style="font-style: italic">Zéro intermédiaire.</span></h2>
 <p style="margin: 0; max-width: 52ch; font-size: 18px; font-weight: 600">Kortado réunit deux spécialistes de l’acquisition, installés à Lyon. Pas de chef de projet ni d’alternant : vous travaillez <span class="hlb">directement avec ceux qui font le travail</span>. Et chaque mois, vous recevez un rapport précis de tout ce qui a été mis en place et ce qui est améliorable.</p>
 <div style="border: 2px solid #1E2A44; border-radius: 16px; background: #FFFFFF; box-shadow: 4px 4px 0 #1E2A44; overflow: hidden">
-<div style="display: flex; gap: 14px; align-items: center; padding: 16px 18px; border-bottom: 2px solid #1E2A44"><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="" style="width: 48px; height: 48px; flex: none; border-radius: 50%; object-fit: cover; border: 2px solid #1E2A44"><div style="flex: 1; min-width: 0"><strong style="display: block; font-size: 18px">Kelian Mercier</strong><span style="color: rgb(74, 86, 112); font-weight: 500; font-size: 15px">Des stratégies LinkedIn qui amènent des rendez-vous.</span></div><span class="tag" style="background: #8FBEF7">LinkedIn</span></div>
-<div style="display: flex; gap: 14px; align-items: center; padding: 16px 18px"><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="" style="width: 48px; height: 48px; flex: none; border-radius: 50%; object-fit: cover; border: 2px solid #1E2A44"><div style="flex: 1; min-width: 0"><strong style="display: block; font-size: 18px">Robin Vincent</strong><span style="color: #4A5670; font-weight: 500; font-size: 15px">Leads et e-commerce, pilotés au coût par client.</span></div><span class="tag" style="background: #FFB000">Google Ads</span></div>
+<div style="display: flex; gap: 14px; align-items: center; padding: 16px 18px; border-bottom: 2px solid #1E2A44"><img loading="lazy" decoding="async" src="/images/photos/kelian.webp" alt="" style="width: 48px; height: 48px; flex: none; border-radius: 50%; object-fit: cover; border: 2px solid #1E2A44"><div style="flex: 1; min-width: 0"><strong style="display: block; font-size: 18px">Kelian Mercier</strong><span style="color: rgb(74, 86, 112); font-weight: 500; font-size: 15px">Des stratégies LinkedIn qui amènent des rendez-vous.</span></div><span class="tag" style="background: #8FBEF7">LinkedIn</span></div>
+<div style="display: flex; gap: 14px; align-items: center; padding: 16px 18px"><img loading="lazy" decoding="async" src="/images/photos/robin.webp" alt="" style="width: 48px; height: 48px; flex: none; border-radius: 50%; object-fit: cover; border: 2px solid #1E2A44"><div style="flex: 1; min-width: 0"><strong style="display: block; font-size: 18px">Robin Vincent</strong><span style="color: #4A5670; font-weight: 500; font-size: 15px">Leads et e-commerce, pilotés au coût par client.</span></div><span class="tag" style="background: #FFB000">Google Ads</span></div>
 </div>
 <div><a class="btn b-n" href="/agence">Découvrir l’agence <span aria-hidden="true">→</span></a></div>
 </div>
@@ -510,7 +550,7 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <nav class="tabs" aria-label="Sections" style="padding-left: 0px"><span class="tab front disp" style="background: #D6E8FF; color: #1E2A44"><span class="tn">04</span>Nos clients</span><a class="tab back disp" href="#inaction" style="background: #FFFFFF; color: #1E2A44"><span class="tn">05</span>Le coût de l’inaction<span class="ar" aria-hidden="true">↓</span></a><a class="tab back disp" href="#faq" style="background: #FFFFFF; color: #1E2A44"><span class="tn">06</span>FAQ<span class="ar" aria-hidden="true">↓</span></a></nav>
 <section id="avis" aria-labelledby="avi-h" class="row sheet" style="background: #D6E8FF">
 <div class="frame av-sec">
-<div class="av-hd"><h2 id="avi-h" class="giant" style="font-size: clamp(46px, 5.6vw, 84px)">Ils en parlent <span class="hlw">mieux que nous.</span></h2><span class="stamp" aria-label="Garantie sans sucre ajouté"><img loading="lazy" decoding="async" src="/images/sticker-le-cool.png" alt="" class="stamp-cup"><span class="stamp-in"><span class="stamp-k">★ Garantie ★</span><span class="stamp-t">Sans sucre<br>ajouté</span></span></span></div>
+<div class="av-hd"><h2 id="avi-h" class="giant" style="font-size: clamp(46px, 5.6vw, 84px)">Ils en parlent <span class="hlw">mieux que nous.</span></h2><span class="stamp" aria-label="Garantie sans sucre ajouté"><img loading="lazy" decoding="async" src="/images/sticker-le-cool.webp" alt="" class="stamp-cup"><span class="stamp-in"><span class="stamp-k">★ Garantie ★</span><span class="stamp-t">Sans sucre<br>ajouté</span></span></span></div>
 <div class="av-g">
 <article class="card"><p class="bq">“Je suis dans un secteur compliqué et assez bouché sur LinkedIn. Mais Kelian a trouvé une com' différenciante pour mon profil, et <span class="hlx" style="--h:#D6E8FF">on génère des RDV qualifiés grâce aux posts</span> ! Merci pour le boulot et la rigueur !”</p><div class="af"><span><span class="av2">P</span><span class="w2"><b>Paul T.</b><span>Fondateur PME dans l'investissement immobilier</span></span></span><span class="lv lv-li">LinkedIn</span></div></article>
 <article class="card"><p class="bq">“Nous avons fait appel à Robin, qui a su mettre en place une stratégie parfaitement adaptée à notre activité. <span class="hlx" style="--h:#FFD27A">Les résultats ont même dépassé ses propres prévisions !</span> Merci pour cet accompagnement.”</p><div class="af"><span><span class="av2" style="background:#FFE29A">A</span><span class="w2"><b>Alain P.</b><span>−71 % de coût par lead</span></span></span><span class="lv lv-ads">Google Ads</span></div></article>
@@ -656,8 +696,8 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <p style="margin:0;max-width:38ch;font-size:19px;font-weight:600">Prenez rendez-vous pour échanger avec nous !<br>Gratuit et sans engagement.</p>
 <ol class="steps"><li class="on"><span>1</span>Vos infos</li><li class=""><span>2</span>Votre créneau</li></ol>
 <div class="kst2" aria-live="polite">
-<div class="kpol" style="left:20px;transform:rotate(-7deg) scale(1);z-index:1;filter:grayscale(0);opacity:1"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
-<div class="kpol" style="left:190px;transform:rotate(6deg) scale(1);z-index:2;filter:grayscale(0);opacity:1"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
+<div class="kpol" style="left:20px;transform:rotate(-7deg) scale(1);z-index:1;filter:grayscale(0);opacity:1"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.webp" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
+<div class="kpol" style="left:190px;transform:rotate(6deg) scale(1);z-index:2;filter:grayscale(0);opacity:1"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.webp" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
 </div>
 <span class="hand ksay">Vous hésitez ? On sera deux autour du café.</span>
 <div class="motiv-row" style="padding: 0 4px; display: flex; align-items: center; gap: 24px">
@@ -666,7 +706,7 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <input id="motiv" class="rng" type="range" min="0" max="100" step="1" value="35">
 <div class="mono" style="display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; color: #4A5670"><span>JE REGARDE</span><span>CURIEUX</span><span>ON Y VA !</span></div>
 </div>
-<span style="flex: none; width: 160px; display: flex; justify-content: center; align-items: center; height: 130px" aria-hidden="true"><span class="cup" style="display: block; width: 111px; transition: width .2s ease"><img loading="lazy" decoding="async" src="/images/tasse.png" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(3px 4px 0 rgba(30,42,68,.18))"></span></span>
+<span style="flex: none; width: 160px; display: flex; justify-content: center; align-items: center; height: 130px" aria-hidden="true"><span class="cup" style="display: block; width: 111px; transition: width .2s ease"><img loading="lazy" decoding="async" src="/images/tasse.webp" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(3px 4px 0 rgba(30,42,68,.18))"></span></span>
 </div>
 </div>
 <div class="card form box" style="box-shadow: 7px 7px 0 #1E2A44; transition: box-shadow .2s ease">
@@ -718,6 +758,7 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <header style="position: sticky; top: 0; z-index: 20; background: {{fond}}; border-bottom: 2px solid #1E2A44">
 <div style="max-width: none; margin: 0; padding: 20px 44px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px">
 <div style="flex: 1 1 0; display: flex"><a href="#top" aria-label="Kortado, accueil" style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -0.045em; text-decoration: none; line-height: 1">kortado<span style="color: #FFB000">.</span></a></div>
+<details class="mnav"><summary aria-label="Menu"><i></i><i></i><i></i></summary><nav class="mnav-p" aria-label="Menu mobile"><a href="/" aria-current="page">Accueil</a><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a><a href="/contact">Contact</a></nav></details>
 <nav aria-label="Navigation principale" class="nav navl">
 <a class="nl" href="/google-ads">Google Ads</a>
 <a class="nl" href="/linkedin">LinkedIn</a>
@@ -739,7 +780,7 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 
 <div class="frame" style="padding: 64px 40px 128px">
 <div style="display: flex; flex-direction: column; gap: 22px; align-items: center; text-align: center; position: relative">
-<img class="sticker-img bob" src="/images/sticker-graphique-etoile.png" alt="" style="left: 114px; width: 162px; --r: -6deg; position: absolute; top: 349px; height: 173px; object-fit: cover; object-position: 0% 50%">
+<img class="sticker-img bob" src="/images/sticker-graphique-etoile.webp" alt="" style="left: 114px; width: 162px; --r: -6deg; position: absolute; top: 349px; height: 173px; object-fit: cover; object-position: 0% 50%">
 
 <span class="hand p1" style="display: inline-flex; align-items: center; gap: 8px"><span>Made In Lyon</span> <svg width="26" height="24" viewBox="0 0 24 22" aria-label="aimer"><path d="M12 21 C5 15 1 11 1 6.5 C1 3.5 3.5 1 6.5 1 C8.6 1 10.6 2.2 12 4 C13.4 2.2 15.4 1 17.5 1 C20.5 1 23 3.5 23 6.5 C23 11 19 15 12 21 Z" fill="#FFB000" stroke="#1E2A44" stroke-width="1.8"></path></svg></span>
 <h1 id="hero-h" class="tt p2">L’agence&nbsp;<span class="tchip" style="background: rgb(255, 255, 255); transform: rotate(-2deg)">Google Ads &amp; LinkedIn</span> qui accélère votre <span class="hlw">croissance</span></h1>
@@ -757,18 +798,18 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <div class="g3" style="gap: 28px">
 <a class="card porte2 tilt tl" href="/google-ads" style="background: #FFFFFF">
 <span class="tag" style="align-self: flex-start">Avec Robin</span>
-<span class="ph" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt=""></span>
+<span class="ph" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/photos/robin.webp" alt=""></span>
 <span style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px"><span><span style="display: block; color: #4A5670; font-weight: 600">Mon budget Ads ne rapporte pas ?</span><span style="display: block; margin-top: 4px; font-size: 34px; font-weight: 800; letter-spacing: -0.04em; line-height: 1">Google Ads</span></span><span class="play" aria-hidden="true">↗</span></span>
 </a>
 <a class="card porte2 tilt tr" href="/linkedin" style="background: #D6E8FF">
 <span class="tag" style="align-self: flex-start">Avec Kelian</span>
-<span class="ph" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt=""></span>
+<span class="ph" aria-hidden="true"><img loading="lazy" decoding="async" src="/images/photos/kelian.webp" alt=""></span>
 <span style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px"><span><span style="display: block; color: rgb(74, 86, 112); font-weight: 600">Mon LinkedIn ne me sert à rien ?</span><span style="display: block; margin-top: 4px; font-size: 34px; font-weight: 800; letter-spacing: -0.04em; line-height: 1">Stratégie LinkedIn</span></span><span class="play" aria-hidden="true">↗</span></span>
 </a>
 <a class="card porte2 tilt tl" href="#rdv" style="background: #FFF3D1">
 <span class="badge" style="right: -14px; bottom: 84px; transform: rotate(8deg)">Offert</span>
 <span class="tag" style="align-self: flex-start">Avec nous deux</span>
-<span class="cup" aria-hidden="true" style="position: absolute; top: 14px; right: 5px; width: 163px; height: 129px"><img loading="lazy" decoding="async" src="/images/sticker-le-cool.png" alt="Sticker Kortado : Le cool" style="max-width:88%;max-height:270px;display:block"></span>
+<span class="cup" aria-hidden="true" style="position: absolute; top: 14px; right: 5px; width: 163px; height: 129px"><img loading="lazy" decoding="async" src="/images/sticker-le-cool.webp" alt="Sticker Kortado : Le cool" style="max-width:88%;max-height:270px;display:block"></span>
 <span style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px"><span><span style="display: block; color: #4A5670; font-weight: 600">On discute de vos besoins</span><span style="display: block; margin-top: 4px; font-size: 34px; font-weight: 800; letter-spacing: -0.04em; line-height: 1">Un café ?</span></span><span class="play" aria-hidden="true">↗</span></span>
 </a>
 </div>
@@ -794,7 +835,7 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <figure style="margin: 0; position: relative">
 
 <div class="card tilt tl" style="padding: 14px; position: relative">
-<div style="aspect-ratio: 4 / 3; border: 2px solid #1E2A44; border-radius: 10px; overflow: hidden; background: #FFFFFF"><img loading="lazy" decoding="async" src="/images/photos/duo.jpg" alt="Robin Vincent et Kelian Mercier, fondateurs de Kortado, accoudés à une rambarde" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block"></div>
+<div style="aspect-ratio: 4 / 3; border: 2px solid #1E2A44; border-radius: 10px; overflow: hidden; background: #FFFFFF"><img loading="lazy" decoding="async" src="/images/photos/duo.webp" alt="Robin Vincent et Kelian Mercier, fondateurs de Kortado, accoudés à une rambarde" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block"></div>
 <figcaption style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 6px 4px; font-weight: 800"><span>Robin &amp; Kelian, à Lyon</span><span class="tag" style="background: #FFB000">Fondateurs de Kortado</span></figcaption>
 </div>
 </figure>
@@ -803,8 +844,8 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <h2 id="eq-h" class="giant" style="font-size: 65px">Une agence. <br>Deux spécialistes. <span class="hl" style="font-style: italic">Zéro intermédiaire.</span></h2>
 <p style="margin: 0; max-width: 52ch; font-size: 18px; font-weight: 600">Kortado réunit deux spécialistes de l’acquisition, installés à Lyon. Pas de chef de projet ni d’alternant : vous travaillez <span class="hlb">directement avec ceux qui font le travail</span>. Et chaque mois, vous recevez un rapport précis de tout ce qui a été mis en place et ce qui est améliorable.</p>
 <div style="border: 2px solid #1E2A44; border-radius: 16px; background: #FFFFFF; box-shadow: 4px 4px 0 #1E2A44; overflow: hidden">
-<div style="display: flex; gap: 14px; align-items: center; padding: 16px 18px; border-bottom: 2px solid #1E2A44"><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="" style="width: 48px; height: 48px; flex: none; border-radius: 50%; object-fit: cover; border: 2px solid #1E2A44"><div style="flex: 1; min-width: 0"><strong style="display: block; font-size: 18px">Kelian Mercier</strong><span style="color: rgb(74, 86, 112); font-weight: 500; font-size: 15px">Des stratégies LinkedIn qui amènent des rendez-vous.</span></div><span class="tag" style="background: #8FBEF7">LinkedIn</span></div>
-<div style="display: flex; gap: 14px; align-items: center; padding: 16px 18px"><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="" style="width: 48px; height: 48px; flex: none; border-radius: 50%; object-fit: cover; border: 2px solid #1E2A44"><div style="flex: 1; min-width: 0"><strong style="display: block; font-size: 18px">Robin Vincent</strong><span style="color: #4A5670; font-weight: 500; font-size: 15px">Leads et e-commerce, pilotés au coût par client.</span></div><span class="tag" style="background: #FFB000">Google Ads</span></div>
+<div style="display: flex; gap: 14px; align-items: center; padding: 16px 18px; border-bottom: 2px solid #1E2A44"><img loading="lazy" decoding="async" src="/images/photos/kelian.webp" alt="" style="width: 48px; height: 48px; flex: none; border-radius: 50%; object-fit: cover; border: 2px solid #1E2A44"><div style="flex: 1; min-width: 0"><strong style="display: block; font-size: 18px">Kelian Mercier</strong><span style="color: rgb(74, 86, 112); font-weight: 500; font-size: 15px">Des stratégies LinkedIn qui amènent des rendez-vous.</span></div><span class="tag" style="background: #8FBEF7">LinkedIn</span></div>
+<div style="display: flex; gap: 14px; align-items: center; padding: 16px 18px"><img loading="lazy" decoding="async" src="/images/photos/robin.webp" alt="" style="width: 48px; height: 48px; flex: none; border-radius: 50%; object-fit: cover; border: 2px solid #1E2A44"><div style="flex: 1; min-width: 0"><strong style="display: block; font-size: 18px">Robin Vincent</strong><span style="color: #4A5670; font-weight: 500; font-size: 15px">Leads et e-commerce, pilotés au coût par client.</span></div><span class="tag" style="background: #FFB000">Google Ads</span></div>
 </div>
 <div><a class="btn b-n" href="/agence">Découvrir l’agence <span aria-hidden="true">→</span></a></div>
 </div>
@@ -842,7 +883,7 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <nav class="tabs" aria-label="Sections" style="padding-left: 0px"><span class="tab front disp" style="background: #D6E8FF; color: #1E2A44"><span class="tn">04</span>Nos clients</span><a class="tab back disp" href="#inaction" style="background: #FFFFFF; color: #1E2A44"><span class="tn">05</span>Le coût de l’inaction<span class="ar" aria-hidden="true">↓</span></a><a class="tab back disp" href="#faq" style="background: #FFFFFF; color: #1E2A44"><span class="tn">06</span>FAQ<span class="ar" aria-hidden="true">↓</span></a></nav>
 <section id="avis" aria-labelledby="avi-h" class="row sheet" style="background: #D6E8FF">
 <div class="frame av-sec">
-<div class="av-hd"><h2 id="avi-h" class="giant" style="font-size: clamp(46px, 5.6vw, 84px)">Ils en parlent <span class="hlw">mieux que nous.</span></h2><span class="stamp" aria-label="Garantie sans sucre ajouté"><img loading="lazy" decoding="async" src="/images/sticker-le-cool.png" alt="" class="stamp-cup"><span class="stamp-in"><span class="stamp-k">★ Garantie ★</span><span class="stamp-t">Sans sucre<br>ajouté</span></span></span></div>
+<div class="av-hd"><h2 id="avi-h" class="giant" style="font-size: clamp(46px, 5.6vw, 84px)">Ils en parlent <span class="hlw">mieux que nous.</span></h2><span class="stamp" aria-label="Garantie sans sucre ajouté"><img loading="lazy" decoding="async" src="/images/sticker-le-cool.webp" alt="" class="stamp-cup"><span class="stamp-in"><span class="stamp-k">★ Garantie ★</span><span class="stamp-t">Sans sucre<br>ajouté</span></span></span></div>
 <div class="av-g">
 <article class="card"><p class="bq">“Je suis dans un secteur compliqué et assez bouché sur LinkedIn. Mais Kelian a trouvé une com' différenciante pour mon profil, et <span class="hlx" style="--h:#D6E8FF">on génère des RDV qualifiés grâce aux posts</span> ! Merci pour le boulot et la rigueur !”</p><div class="af"><span><span class="av2">P</span><span class="w2"><b>Paul T.</b><span>Fondateur PME dans l'investissement immobilier</span></span></span><span class="lv lv-li">LinkedIn</span></div></article>
 <article class="card"><p class="bq">“Nous avons fait appel à Robin, qui a su mettre en place une stratégie parfaitement adaptée à notre activité. <span class="hlx" style="--h:#FFD27A">Les résultats ont même dépassé ses propres prévisions !</span> Merci pour cet accompagnement.”</p><div class="af"><span><span class="av2" style="background:#FFE29A">A</span><span class="w2"><b>Alain P.</b><span>−71 % de coût par lead</span></span></span><span class="lv lv-ads">Google Ads</span></div></article>
@@ -978,8 +1019,8 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <p style="margin:0;max-width:38ch;font-size:19px;font-weight:600">Prenez rendez-vous pour échanger avec nous !<br>Gratuit et sans engagement.</p>
 <ol class="steps"><li class="{{st1}}"><span>1</span>Vos infos</li><li class="{{st2}}"><span>2</span>{{step2Txt}}</li></ol>
 <div class="kst2" aria-live="polite">
-<div class="kpol" style="{{polK}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
-<div class="kpol" style="{{polR}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
+<div class="kpol" style="{{polK}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.webp" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
+<div class="kpol" style="{{polR}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.webp" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
 </div>
 <span class="hand ksay">{{polSay}}</span>
 <div class="motiv-row" style="padding: 0 4px; display: flex; align-items: center; gap: 24px">
@@ -988,7 +1029,7 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 <input id="motiv" class="rng" type="range" min="0" max="100" step="1" value="{{motiv}}" onInput="{{onMotiv}}">
 <div class="mono" style="display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; color: #4A5670"><span>JE REGARDE</span><span>CURIEUX</span><span>ON Y VA !</span></div>
 </div>
-<span style="flex: none; width: 160px; display: flex; justify-content: center; align-items: center; height: 130px" aria-hidden="true"><span class="cup" style="display: block; width: {{cupW}}; transition: width .2s ease"><img loading="lazy" decoding="async" src="/images/tasse.png" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(3px 4px 0 rgba(30,42,68,.18))"></span></span>
+<span style="flex: none; width: 160px; display: flex; justify-content: center; align-items: center; height: 130px" aria-hidden="true"><span class="cup" style="display: block; width: {{cupW}}; transition: width .2s ease"><img loading="lazy" decoding="async" src="/images/tasse.webp" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(3px 4px 0 rgba(30,42,68,.18))"></span></span>
 </div>
 </div>
 <div class="card form box" style="box-shadow: {{calSh}}; transition: box-shadow .2s ease">
@@ -1006,7 +1047,7 @@ section[aria-label="Kortado en chiffres"]{display:none !important}
 </sc-if>
 <sc-if value="{{showCal}}" hint-placeholder-val="{{ false }}">
 <div class="calhd"><span class="sph" style="width:64px;height:64px"><img loading="lazy" decoding="async" src="{{calImg}}" alt=""></span><span><b>{{calTitle}}</b><span class="s">{{calSub}}</span></span><span class="tag" style="background:{{calBg}}">{{calTag}}</span></div>
-<div class="cal-box"><span style="color:#4A5670;font-weight:500">25 minutes, en visio ou autour d’un vrai café à Lyon.</span><iframe class="cal-if" src="{{calEmbed}}" title="Choisir un créneau avec Kortado" loading="lazy"></iframe><a class="cal-alt" href="{{calUrl}}" target="_blank" rel="noopener">Le calendrier ne s’affiche pas ? Ouvrir dans un nouvel onglet <span aria-hidden="true">↗</span></a></div>
+<div class="cal-box"><span style="color:#4A5670;font-weight:500">25 minutes, en visio ou autour d’un vrai café à Lyon.</span><sc-if value="{{calOk}}"><iframe class="cal-if" src="{{calEmbed}}" title="Choisir un créneau avec Kortado" loading="lazy"></iframe></sc-if><sc-if value="{{calAsk}}"><div class="cal-gate"><strong style="font-size:20px">Choisissez votre créneau</strong><span>L’agenda est fourni par Calendly, qui dépose ses propres cookies. Il s’affiche après votre accord.</span><button type="button" class="btn b-a pill" onClick="{{onCal}}" style="background:#FFB000;color:#1E2A44;min-height:48px">Afficher l’agenda</button></div></sc-if><a class="cal-alt" href="{{calUrl}}" target="_blank" rel="noopener">Le calendrier ne s’affiche pas ? Ouvrir dans un nouvel onglet <span aria-hidden="true">↗</span></a></div>
 <button type="button" class="backbtn" onClick="{{prev}}">← Modifier mes infos</button>
 </sc-if>
 
@@ -1056,15 +1097,15 @@ class Component extends DCLogic {
       const pr = {}, onPz = {};
       ['g', 'li', 'idk'].forEach(k => { pr[k] = s.presta === k ? 'true' : 'false'; onPz[k] = () => this.setState({ presta: s.presta === k ? null : k, err: '' }); });
       const C = {
-        g: { img: '/images/photos/robin.jpg', title: 'Un café Google Ads avec Robin', sub: 'Pour parler de vos campagnes', tag: 'Google Ads', bg: '#FFB000', ph: 'Choisissez votre créneau', url: 'https://calendly.com/consultant-robinvincent/' },
-        li: { img: '/images/photos/kelian.jpg', title: 'Un café LinkedIn avec Kelian', sub: 'Pour parler de votre LinkedIn', tag: 'LinkedIn', bg: '#8FBEF7', ph: 'Choisissez votre créneau', url: 'https://calendly.com/kelian-ventes/rv-decouverte' },
-        idk: { img: '/images/photos/duo.jpg', title: 'Un café avec Robin et Kelian', sub: 'Pour faire le tour de votre acquisition', tag: 'Les deux', bg: '#FFE29A', ph: 'Choisissez votre créneau', url: 'https://calendly.com/kelian-ventes/rv-decouverte' }
+        g: { img: '/images/photos/robin.webp', title: 'Un café Google Ads avec Robin', sub: 'Pour parler de vos campagnes', tag: 'Google Ads', bg: '#FFB000', ph: 'Choisissez votre créneau', url: 'https://calendly.com/consultant-robinvincent/' },
+        li: { img: '/images/photos/kelian.webp', title: 'Un café LinkedIn avec Kelian', sub: 'Pour parler de votre LinkedIn', tag: 'LinkedIn', bg: '#8FBEF7', ph: 'Choisissez votre créneau', url: 'https://calendly.com/kelian-ventes/rv-decouverte' },
+        idk: { img: '/images/photos/duo.webp', title: 'Un café avec Robin et Kelian', sub: 'Pour faire le tour de votre acquisition', tag: 'Les deux', bg: '#FFE29A', ph: 'Choisissez votre créneau', url: 'https://calendly.com/kelian-ventes/rv-decouverte' }
       };
       const c = C[s.presta || 'idk'];
       const kk = (s.presta === 'g' || s.presta === 'li') ? s.presta : 'idk';
       const NM = { g: 'Robin', li: 'Kelian' };
       const POS = { idk: { K: [20, -7, 1, 1, 0], R: [190, 6, 1, 2, 0] }, g: { K: [300, 15, .72, 1, 1], R: [90, -2, 1.12, 3, 0] }, li: { K: [90, -2, 1.12, 3, 0], R: [300, 15, .72, 1, 1] } };
-      const pst = (v) => 'left:' + v[0] + 'px;transform:rotate(' + v[1] + 'deg) scale(' + v[2] + ');z-index:' + v[3] + ';filter:grayscale(' + v[4] + ');opacity:' + (v[4] ? .55 : 1);
+      const pst = (v) => 'left:' + (typeof window !== 'undefined' && window.innerWidth < 600 ? Math.min(v[0], 175) : v[0]) + 'px;transform:rotate(' + v[1] + 'deg) scale(' + v[2] + ');z-index:' + v[3] + ';filter:grayscale(' + v[4] + ');opacity:' + (v[4] ? .55 : 1);
       return { pr, onPz,
         polK: pst(POS[kk].K), polR: pst(POS[kk].R),
         polSay: kk === 'idk' ? 'Vous hésitez ? On sera deux autour du café.' : 'C’est ' + NM[kk] + ' qui vous sert le café !',
@@ -1079,7 +1120,7 @@ class Component extends DCLogic {
           return s.presta ? (window.kRdv(s.presta), this.setState({ step: 2, err: '' })) : this.setState({ err: 'Dites-nous juste ce qui vous intéresse, même « je ne sais pas encore ».' });
         },
         prev: () => this.setState({ step: 1 }),
-        calImg: c.img, calTitle: c.title, calSub: c.sub, calTag: c.tag, calBg: c.bg, calPh: c.ph, calUrl: c.url, calEmbed: c.url + '?embed_domain=kortado.fr&embed_type=Inline&hide_gdpr_banner=1' };
+        calImg: c.img, calTitle: c.title, calSub: c.sub, calTag: c.tag, calBg: c.bg, calPh: c.ph, calUrl: c.url, calOk: !!(s.calOn || (typeof window.getCkyConsent === 'function' && ((window.getCkyConsent() || {}).categories || {}).functional)), calAsk: !(s.calOn || (typeof window.getCkyConsent === 'function' && ((window.getCkyConsent() || {}).categories || {}).functional)), onCal: () => this.setState({ calOn: true }), calEmbed: c.url + '?embed_domain=kortado.fr&embed_type=Inline&hide_gdpr_banner=1' };
     };
     this.scoreOf = () => { let s = 0; this.state.rep.forEach((r, i) => { if (r === true) s += this.Q[i].p; }); return s; };
     this.setRep = (i, v) => { const r = this.state.rep.slice(); r[i] = v; this.setState({ rep: r }); };

@@ -681,6 +681,45 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 #confiance .ylg-pl{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#1E2A44;color:#FFFFFF;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;font-weight:800;line-height:1}
 #confiance .ylg-t{font-family:'Gochi Hand',cursive;font-size:22px;line-height:1.1}
 </style>
+<style>
+/* Lot mobile */
+.mnav{display:none}
+@media (max-width:1023px){
+html{zoom:1 !important}
+.mnav{display:block;order:3;flex:none;margin-left:4px}
+.mnav>summary{list-style:none;cursor:pointer;width:46px;height:46px;border:2px solid #1E2A44;border-radius:12px;background:#FFFFFF;box-shadow:3px 3px 0 #1E2A44;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;box-sizing:border-box}
+.mnav>summary::-webkit-details-marker{display:none}
+.mnav>summary:focus-visible{outline:3px solid #2F6FD6;outline-offset:3px}
+.mnav>summary i{display:block;width:20px;height:2.5px;border-radius:2px;background:#1E2A44;transition:transform .2s ease,opacity .2s ease}
+.mnav[open]>summary i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.mnav[open]>summary i:nth-child(2){opacity:0}
+.mnav[open]>summary i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.mnav-p{position:absolute;left:0;right:0;top:100%;background:#FCFBF8;border-bottom:2px solid #1E2A44;box-shadow:0 10px 0 rgba(30,42,68,.12);display:flex;flex-direction:column;padding:6px 0 10px;z-index:30}
+.mnav-p a{display:block;padding:14px 22px;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;font-weight:800;letter-spacing:-0.02em;color:#1E2A44;text-decoration:none;border-bottom:1px dashed rgba(30,42,68,.22)}
+.mnav-p a:last-child{border-bottom:0}
+.mnav-p a[aria-current]{background:#FFE29A}
+header>div,.hd-in{padding:12px 16px !important;gap:8px !important}
+header .live{display:none !important}
+header a[aria-label="Kortado, accueil"]{font-size:32px !important}
+header .btn{min-height:44px !important;padding:0 14px !important;font-size:14px !important;white-space:nowrap}
+#faq .g2{grid-template-columns:minmax(0,1fr) !important;gap:20px !important}
+#faq .g2>div:first-child:not(.cell){padding:0 !important}
+#faq .g2>.cell:first-child{padding:56px 20px 4px !important}
+#rdv .motiv-row{display:none !important}
+#rdv .fsend .btn{width:100%;justify-content:center;font-size:16px !important;padding:0 18px !important;min-height:54px}
+.eng-note.eng-below{position:static !important;margin:22px 0 0 !important}
+#rdv .form{padding:26px 20px 22px !important}
+#rdv .steps{flex-wrap:wrap}
+#rdv .steps li{white-space:nowrap}
+#rdv .fsend .btn{font-size:15px !important}
+section[aria-labelledby="hero-h"] p.p3,.chero p.sub{font-size:17px !important}
+footer span a{display:inline-block;padding:8px 0}
+.fl a{line-height:2.6 !important}
+}
+/* Agenda Calendly : affiché après accord */
+#rdv .cal-gate{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:240px;padding:20px;text-align:center}
+#rdv .cal-gate span{color:#4A5670;font-weight:500;max-width:36ch}
+</style>
 </head>
 <body>
 <div id="dc-root">
@@ -690,6 +729,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <header style="position: sticky; top: 0; z-index: 20; background: #FCFBF8; border-bottom: 2px solid #1E2A44">
 <div style="max-width: none; margin: 0; padding: 20px 44px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px">
 <div style="flex: 1 1 0; display: flex"><a href="/" aria-label="Kortado, accueil" style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -0.045em; text-decoration: none; line-height: 1">kortado<span style="color: #FFB000">.</span></a></div>
+<details class="mnav"><summary aria-label="Menu"><i></i><i></i><i></i></summary><nav class="mnav-p" aria-label="Menu mobile"><a href="/">Accueil</a><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a><a href="/cas-clients" aria-current="page">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a><a href="/contact">Contact</a></nav></details>
 <nav aria-label="Navigation principale" class="nav navl">
 <a class="nl" href="/google-ads">Google Ads</a>
 <a class="nl" href="/linkedin">LinkedIn</a>
@@ -711,10 +751,10 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 
 <h1 id="hero-h" class="p2">Passer d'un profil LinkedIn abandonné à un levier de <span class="hlw" style="background:linear-gradient(transparent 14%,#FFFFFF 14%,#FFFFFF 92%,transparent 92%) !important">prospects</span> en <span class="hlw" style="background:linear-gradient(transparent 14%,#FFFFFF 14%,#FFFFFF 92%,transparent 92%) !important">6 mois</span>.</h1>
 
-<div class="by p3"><span class="sph"><img src="/images/photos/kelian.jpg" alt="Kelian"></span><span>Cas suivi et rédigé par Kelian<small>ACCOMPAGNEMENT DE 6 MOIS · LECTURE 3 MIN</small></span></div>
+<div class="by p3"><span class="sph"><img src="/images/photos/kelian.webp" alt="Kelian"></span><span>Cas suivi et rédigé par Kelian<small>ACCOMPAGNEMENT DE 6 MOIS · LECTURE 3 MIN</small></span></div>
 </div>
 <div class="kres"><div class="bigres p3" aria-label="Résultat clé">
-<img src="/images/tasse.png" alt="" class="cupx cup">
+<img src="/images/tasse.webp" alt="" class="cupx cup">
 <span class="lab" style="color:#8FBEF7">Le résultat clé</span>
 <b>18</b>
 <span class="rl">prises de contact générées</span>
@@ -745,7 +785,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <div class="frame sec">
 <div style="display:flex;flex-direction:column;gap:14px"><h2 id="strategie-h" class="giant h2s">La stratégie, <span class="hlw">en bref</span>.</h2></div>
 <div class="cn"><div class="cn-ch"><span class="cn-num" style="background:#8FBEF7">1</span><div><h3>Analyse de son expertise et de son secteur</h3><p>Un rendez-vous pour comprendre son métier, ses clients, ses opinions, puis l’analyse de ce que publiaient ses concurrents.<br>Résultat : un angle différenciant et 3 piliers de contenu prêts pour les posts.</p><p class="cn-why"><b>Pourquoi :</b>&nbsp;Pour trouver l’angle mort de son marché, et développer son monopole personnel, qui le rend irremplaçable.</p></div></div><div class="cn-ch"><span class="cn-num" style="background:#D6E8FF">2</span><div><h3>Refonte totale du profil pour optimiser la conversion.</h3><p>Titre, bannière, section « À propos », sélection et expériences : tout est réécrit pour parler à ses prospects, et leur donner envie de le contacter.</p><p class="cn-why"><b>Pourquoi : </b><span style="font-weight: normal">Pour avoir un meilleur taux de conversion du profil. On le réfléchit comme une page de vente, pour maximiser les clis sur les liens de rendez-vous.</span></p></div></div><div class="cn-ch"><span class="cn-num" style="background:#FFE29A">3</span><div><h3>2 posts par semaine, chacun avec un rôle précis.</h3><p>Un calendrier éditorial qui alterne les formats qui font de la portée et ceux qui créent des prises de contacts. La stratégie suit un systeme testé et amélioré sur + de 40 profils LinkedIn accompagnés.</p><p class="cn-why"><b>Pourquoi :</b>&nbsp;On crée un entonnoir de contenus. On sait d'avance quels contenus créent une audience qualifiée, et lesquels déclenchent des rendez-vous.</p></div></div><div class="cn-ch hot"><span class="cn-num" style="background:#FFB000">4</span><div><h3>Une prospection ultra-ciblée</h3><p>Développement de son réseau, message d'ajout aux prospects, et ouverture de discussions en DM avec des profils qualifiés.</p><p class="cn-why"><b>Pourquoi :</b>&nbsp;Pour créer des discussions et aller chercher des rendez-vous qualifiés</p></div></div></div>
-<aside class="lm" aria-labelledby="lm-h"><img loading="lazy" decoding="async" src="/images/tasse.png" alt="" class="lm-cup"><div class="lm-txt"><span class="lm-k">Ça, c’est la version courte 😉</span><h3 id="lm-h">Recevez la <span class="hlw">méthode complète en 12 étapes</span>, celle qu’on a appliquée pour Paul.</h3></div><form class="lm-f" name="methode-12-etapes" onsubmit="return kLead(this)"><label for="lm-mail" class="lm-l">Votre e-mail</label><div class="lm-row"><input id="lm-mail" class="lm-in" type="email" autocomplete="email" placeholder="camille@entreprise.fr" required=""><button type="submit" class="btn b-a pill lm-b">Je la reçois <span aria-hidden="true">→</span></button></div><small class="lm-s">Vos infos servent uniquement à vous envoyer la méthode. <a href="/confidentialite" style="color:inherit;text-decoration:underline">En savoir plus</a></small></form></aside>
+<aside class="lm" aria-labelledby="lm-h"><img loading="lazy" decoding="async" src="/images/tasse.webp" alt="" class="lm-cup"><div class="lm-txt"><span class="lm-k">Ça, c’est la version courte 😉</span><h3 id="lm-h">Recevez la <span class="hlw">méthode complète en 12 étapes</span>, celle qu’on a appliquée pour Paul.</h3></div><form class="lm-f" name="methode-12-etapes" onsubmit="return kLead(this)"><label for="lm-mail" class="lm-l">Votre e-mail</label><div class="lm-row"><input id="lm-mail" class="lm-in" type="email" autocomplete="email" placeholder="camille@entreprise.fr" required=""><button type="submit" class="btn b-a pill lm-b">Je la reçois <span aria-hidden="true">→</span></button></div><small class="lm-s">Vos infos servent uniquement à vous envoyer la méthode. <a href="/confidentialite" style="color:inherit;text-decoration:underline">En savoir plus</a></small></form></aside>
 </div>
 </section>
 </div>
@@ -767,7 +807,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 </section>
 </div>
 
-<div class="inter" role="complementary" aria-label="Prendre un café"><div class="istk"><img loading="lazy" decoding="async" src="/images/tasse.png" alt="" class="istk-cup"><div><p class="istk-t">Votre LinkedIn ne rapporte <span class="hlw">rien</span> ?</p><p class="istk-s">On en parle autour d’un café ☕ <br>25 min, gratuit et sans engagement.</p></div><a class="btn b-a pill istk-b" href="#rdv">Prendre un café avec Kelian <span aria-hidden="true">→</span></a></div></div>
+<div class="inter" role="complementary" aria-label="Prendre un café"><div class="istk"><img loading="lazy" decoding="async" src="/images/tasse.webp" alt="" class="istk-cup"><div><p class="istk-t">Votre LinkedIn ne rapporte <span class="hlw">rien</span> ?</p><p class="istk-s">On en parle autour d’un café ☕ <br>25 min, gratuit et sans engagement.</p></div><a class="btn b-a pill istk-b" href="#rdv">Prendre un café avec Kelian <span aria-hidden="true">→</span></a></div></div>
 
 <div class="shw">
 <nav class="tabs" aria-label="Sections" style="padding-left: 0px"><span class="tab front disp" style="background: #D6E8FF; color: #1E2A44">Le mot du client</span><a class="tab back disp" href="#faq" style="background: #FFFFFF; color: #1E2A44">Vos questions<span class="ar" aria-hidden="true">↓</span></a><a class="tab back disp" href="#rdv" style="background: #FFF3D1; color: #1E2A44">On prend un café ?<span class="ar" aria-hidden="true">↓</span></a></nav>
@@ -803,8 +843,8 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <p style="margin:0;max-width:38ch;font-size:19px;font-weight:600">Prenez rendez-vous pour échanger avec nous !<br>Gratuit et sans engagement.</p>
 <ol class="steps"><li class="on"><span>1</span>Vos infos</li><li class=""><span>2</span>Votre créneau avec Kelian</li></ol>
 <div class="kst2" aria-live="polite">
-<div class="kpol" style="left:90px;transform:rotate(-2deg) scale(1.12);z-index:3;filter:grayscale(0);opacity:1"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
-<div class="kpol" style="left:300px;transform:rotate(15deg) scale(0.72);z-index:1;filter:grayscale(1);opacity:0.55"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
+<div class="kpol" style="left:90px;transform:rotate(-2deg) scale(1.12);z-index:3;filter:grayscale(0);opacity:1"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.webp" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
+<div class="kpol" style="left:300px;transform:rotate(15deg) scale(0.72);z-index:1;filter:grayscale(1);opacity:0.55"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.webp" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
 </div>
 <span class="hand ksay">C’est Kelian qui vous sert le café !</span>
 <div class="motiv-row" style="padding: 0 4px; display: flex; align-items: center; gap: 24px">
@@ -813,7 +853,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <input id="motiv" class="rng" type="range" min="0" max="100" step="1" value="35">
 <div class="mono" style="display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; color: #4A5670"><span>JE REGARDE</span><span>CURIEUX</span><span>ON Y VA !</span></div>
 </div>
-<span style="flex: none; width: 160px; display: flex; justify-content: center; align-items: center; height: 130px" aria-hidden="true"><span class="cup" style="display: block; width: 111px; transition: width .2s ease"><img loading="lazy" decoding="async" src="/images/tasse.png" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(3px 4px 0 rgba(30,42,68,.18))"></span></span>
+<span style="flex: none; width: 160px; display: flex; justify-content: center; align-items: center; height: 130px" aria-hidden="true"><span class="cup" style="display: block; width: 111px; transition: width .2s ease"><img loading="lazy" decoding="async" src="/images/tasse.webp" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(3px 4px 0 rgba(30,42,68,.18))"></span></span>
 </div>
 </div>
 <div class="card form box" style="box-shadow: 7px 7px 0 #1E2A44; transition: box-shadow .2s ease">
@@ -830,7 +870,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <p class="err" role="status"></p>
 
 
-<img loading="lazy" decoding="async" src="/images/tasse.png" alt="" class="fcup cup">
+<img loading="lazy" decoding="async" src="/images/tasse.webp" alt="" class="fcup cup">
 </div>
 </div>
 </div>
@@ -865,6 +905,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <header style="position: sticky; top: 0; z-index: 20; background: {{fond}}; border-bottom: 2px solid #1E2A44">
 <div style="max-width: none; margin: 0; padding: 20px 44px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px">
 <div style="flex: 1 1 0; display: flex"><a href="/" aria-label="Kortado, accueil" style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -0.045em; text-decoration: none; line-height: 1">kortado<span style="color: #FFB000">.</span></a></div>
+<details class="mnav"><summary aria-label="Menu"><i></i><i></i><i></i></summary><nav class="mnav-p" aria-label="Menu mobile"><a href="/">Accueil</a><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a><a href="/cas-clients" aria-current="page">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a><a href="/contact">Contact</a></nav></details>
 <nav aria-label="Navigation principale" class="nav navl">
 <a class="nl" href="/google-ads">Google Ads</a>
 <a class="nl" href="/linkedin">LinkedIn</a>
@@ -886,10 +927,10 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 
 <h1 id="hero-h" class="p2">Passer d'un profil LinkedIn abandonné à un levier de <span class="hlw" style="background:linear-gradient(transparent 14%,#FFFFFF 14%,#FFFFFF 92%,transparent 92%) !important">prospects</span> en <span class="hlw" style="background:linear-gradient(transparent 14%,#FFFFFF 14%,#FFFFFF 92%,transparent 92%) !important">6 mois</span>.</h1>
 
-<div class="by p3"><span class="sph"><img src="/images/photos/kelian.jpg" alt="Kelian"></span><span>Cas suivi et rédigé par Kelian<small>ACCOMPAGNEMENT DE 6 MOIS · LECTURE 3 MIN</small></span></div>
+<div class="by p3"><span class="sph"><img src="/images/photos/kelian.webp" alt="Kelian"></span><span>Cas suivi et rédigé par Kelian<small>ACCOMPAGNEMENT DE 6 MOIS · LECTURE 3 MIN</small></span></div>
 </div>
 <div class="kres"><div class="bigres p3" aria-label="Résultat clé">
-<img src="/images/tasse.png" alt="" class="cupx cup">
+<img src="/images/tasse.webp" alt="" class="cupx cup">
 <span class="lab" style="color:#8FBEF7">Le résultat clé</span>
 <b>18</b>
 <span class="rl">prises de contact générées</span>
@@ -920,7 +961,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <div class="frame sec">
 <div style="display:flex;flex-direction:column;gap:14px"><h2 id="strategie-h" class="giant h2s">La stratégie, <span class="hlw">en bref</span>.</h2></div>
 <div class="cn"><div class="cn-ch"><span class="cn-num" style="background:#8FBEF7">1</span><div><h3>Analyse de son expertise et de son secteur</h3><p>Un rendez-vous pour comprendre son métier, ses clients, ses opinions, puis l’analyse de ce que publiaient ses concurrents.<br>Résultat : un angle différenciant et 3 piliers de contenu prêts pour les posts.</p><p class="cn-why"><b>Pourquoi :</b>&nbsp;Pour trouver l’angle mort de son marché, et développer son monopole personnel, qui le rend irremplaçable.</p></div></div><div class="cn-ch"><span class="cn-num" style="background:#D6E8FF">2</span><div><h3>Refonte totale du profil pour optimiser la conversion.</h3><p>Titre, bannière, section « À propos », sélection et expériences : tout est réécrit pour parler à ses prospects, et leur donner envie de le contacter.</p><p class="cn-why"><b>Pourquoi : </b><span style="font-weight: normal">Pour avoir un meilleur taux de conversion du profil. On le réfléchit comme une page de vente, pour maximiser les clis sur les liens de rendez-vous.</span></p></div></div><div class="cn-ch"><span class="cn-num" style="background:#FFE29A">3</span><div><h3>2 posts par semaine, chacun avec un rôle précis.</h3><p>Un calendrier éditorial qui alterne les formats qui font de la portée et ceux qui créent des prises de contacts. La stratégie suit un systeme testé et amélioré sur + de 40 profils LinkedIn accompagnés.</p><p class="cn-why"><b>Pourquoi :</b>&nbsp;On crée un entonnoir de contenus. On sait d'avance quels contenus créent une audience qualifiée, et lesquels déclenchent des rendez-vous.</p></div></div><div class="cn-ch hot"><span class="cn-num" style="background:#FFB000">4</span><div><h3>Une prospection ultra-ciblée</h3><p>Développement de son réseau, message d'ajout aux prospects, et ouverture de discussions en DM avec des profils qualifiés.</p><p class="cn-why"><b>Pourquoi :</b>&nbsp;Pour créer des discussions et aller chercher des rendez-vous qualifiés</p></div></div></div>
-<aside class="lm" aria-labelledby="lm-h"><img loading="lazy" decoding="async" src="/images/tasse.png" alt="" class="lm-cup"><div class="lm-txt"><span class="lm-k">Ça, c’est la version courte 😉</span><h3 id="lm-h">Recevez la <span class="hlw">méthode complète en 12 étapes</span>, celle qu’on a appliquée pour Paul.</h3></div><form class="lm-f" name="methode-12-etapes" onsubmit="return kLead(this)"><label for="lm-mail" class="lm-l">Votre e-mail</label><div class="lm-row"><input id="lm-mail" class="lm-in" type="email" autocomplete="email" placeholder="camille@entreprise.fr" required=""><button type="submit" class="btn b-a pill lm-b">Je la reçois <span aria-hidden="true">→</span></button></div><small class="lm-s">Vos infos servent uniquement à vous envoyer la méthode. <a href="/confidentialite" style="color:inherit;text-decoration:underline">En savoir plus</a></small></form></aside>
+<aside class="lm" aria-labelledby="lm-h"><img loading="lazy" decoding="async" src="/images/tasse.webp" alt="" class="lm-cup"><div class="lm-txt"><span class="lm-k">Ça, c’est la version courte 😉</span><h3 id="lm-h">Recevez la <span class="hlw">méthode complète en 12 étapes</span>, celle qu’on a appliquée pour Paul.</h3></div><form class="lm-f" name="methode-12-etapes" onsubmit="return kLead(this)"><label for="lm-mail" class="lm-l">Votre e-mail</label><div class="lm-row"><input id="lm-mail" class="lm-in" type="email" autocomplete="email" placeholder="camille@entreprise.fr" required=""><button type="submit" class="btn b-a pill lm-b">Je la reçois <span aria-hidden="true">→</span></button></div><small class="lm-s">Vos infos servent uniquement à vous envoyer la méthode. <a href="/confidentialite" style="color:inherit;text-decoration:underline">En savoir plus</a></small></form></aside>
 </div>
 </section>
 </div>
@@ -942,7 +983,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 </section>
 </div>
 
-<div class="inter" role="complementary" aria-label="Prendre un café"><div class="istk"><img loading="lazy" decoding="async" src="/images/tasse.png" alt="" class="istk-cup"><div><p class="istk-t">Votre LinkedIn ne rapporte <span class="hlw">rien</span> ?</p><p class="istk-s">On en parle autour d’un café ☕ <br>25 min, gratuit et sans engagement.</p></div><a class="btn b-a pill istk-b" href="#rdv">Prendre un café avec Kelian <span aria-hidden="true">→</span></a></div></div>
+<div class="inter" role="complementary" aria-label="Prendre un café"><div class="istk"><img loading="lazy" decoding="async" src="/images/tasse.webp" alt="" class="istk-cup"><div><p class="istk-t">Votre LinkedIn ne rapporte <span class="hlw">rien</span> ?</p><p class="istk-s">On en parle autour d’un café ☕ <br>25 min, gratuit et sans engagement.</p></div><a class="btn b-a pill istk-b" href="#rdv">Prendre un café avec Kelian <span aria-hidden="true">→</span></a></div></div>
 
 <div class="shw">
 <nav class="tabs" aria-label="Sections" style="padding-left: 0px"><span class="tab front disp" style="background: #D6E8FF; color: #1E2A44">Le mot du client</span><a class="tab back disp" href="#faq" style="background: #FFFFFF; color: #1E2A44">Vos questions<span class="ar" aria-hidden="true">↓</span></a><a class="tab back disp" href="#rdv" style="background: #FFF3D1; color: #1E2A44">On prend un café ?<span class="ar" aria-hidden="true">↓</span></a></nav>
@@ -978,8 +1019,8 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <p style="margin:0;max-width:38ch;font-size:19px;font-weight:600">Prenez rendez-vous pour échanger avec nous !<br>Gratuit et sans engagement.</p>
 <ol class="steps"><li class="{{st1}}"><span>1</span>Vos infos</li><li class="{{st2}}"><span>2</span>{{step2Txt}}</li></ol>
 <div class="kst2" aria-live="polite">
-<div class="kpol" style="{{polK}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
-<div class="kpol" style="{{polR}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
+<div class="kpol" style="{{polK}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.webp" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
+<div class="kpol" style="{{polR}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.webp" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
 </div>
 <span class="hand ksay">{{polSay}}</span>
 <div class="motiv-row" style="padding: 0 4px; display: flex; align-items: center; gap: 24px">
@@ -988,7 +1029,7 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 <input id="motiv" class="rng" type="range" min="0" max="100" step="1" value="{{motiv}}" onInput="{{onMotiv}}">
 <div class="mono" style="display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; color: #4A5670"><span>JE REGARDE</span><span>CURIEUX</span><span>ON Y VA !</span></div>
 </div>
-<span style="flex: none; width: 160px; display: flex; justify-content: center; align-items: center; height: 130px" aria-hidden="true"><span class="cup" style="display: block; width: {{cupW}}; transition: width .2s ease"><img loading="lazy" decoding="async" src="/images/tasse.png" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(3px 4px 0 rgba(30,42,68,.18))"></span></span>
+<span style="flex: none; width: 160px; display: flex; justify-content: center; align-items: center; height: 130px" aria-hidden="true"><span class="cup" style="display: block; width: {{cupW}}; transition: width .2s ease"><img loading="lazy" decoding="async" src="/images/tasse.webp" alt="" style="display: block; width: 100%; height: auto; filter: drop-shadow(3px 4px 0 rgba(30,42,68,.18))"></span></span>
 </div>
 </div>
 <div class="card form box" style="box-shadow: {{calSh}}; transition: box-shadow .2s ease">
@@ -1006,10 +1047,10 @@ body{timeline-scope:--s1,--s2,--s3,--s4,--s5,--s6,--s7,--s8,--s9}
 </sc-if>
 <sc-if value="{{showCal}}" hint-placeholder-val="{{ false }}">
 <div class="calhd"><span class="sph" style="width:64px;height:64px"><img loading="lazy" decoding="async" src="{{calImg}}" alt=""></span><span><b>{{calTitle}}</b><span class="s">{{calSub}}</span></span><span class="tag" style="background:{{calBg}}">{{calTag}}</span></div>
-<div class="cal-box"><span style="color:#4A5670;font-weight:500">25 minutes, en visio ou autour d’un vrai café à Lyon.</span><iframe class="cal-if" src="{{calEmbed}}" title="Choisir un créneau avec Kortado" loading="lazy"></iframe><a class="cal-alt" href="{{calUrl}}" target="_blank" rel="noopener">Le calendrier ne s’affiche pas ? Ouvrir dans un nouvel onglet <span aria-hidden="true">↗</span></a></div>
+<div class="cal-box"><span style="color:#4A5670;font-weight:500">25 minutes, en visio ou autour d’un vrai café à Lyon.</span><sc-if value="{{calOk}}"><iframe class="cal-if" src="{{calEmbed}}" title="Choisir un créneau avec Kortado" loading="lazy"></iframe></sc-if><sc-if value="{{calAsk}}"><div class="cal-gate"><strong style="font-size:20px">Choisissez votre créneau</strong><span>L’agenda est fourni par Calendly, qui dépose ses propres cookies. Il s’affiche après votre accord.</span><button type="button" class="btn b-a pill" onClick="{{onCal}}" style="background:#FFB000;color:#1E2A44;min-height:48px">Afficher l’agenda</button></div></sc-if><a class="cal-alt" href="{{calUrl}}" target="_blank" rel="noopener">Le calendrier ne s’affiche pas ? Ouvrir dans un nouvel onglet <span aria-hidden="true">↗</span></a></div>
 <button type="button" class="backbtn" onClick="{{prev}}">← Modifier mes infos</button>
 </sc-if>
-<img loading="lazy" decoding="async" src="/images/tasse.png" alt="" class="fcup cup">
+<img loading="lazy" decoding="async" src="/images/tasse.webp" alt="" class="fcup cup">
 </div>
 </div>
 </div>
@@ -1046,15 +1087,15 @@ class Component extends DCLogic {
       const pr = {}, onPz = {};
       ['g', 'li', 'idk'].forEach(k => { pr[k] = s.presta === k ? 'true' : 'false'; onPz[k] = () => this.setState({ presta: s.presta === k ? null : k, err: '' }); });
       const C = {
-        g: { img: '/images/photos/robin.jpg', title: 'Un café Google Ads avec Robin', sub: 'Pour parler de vos campagnes', tag: 'Google Ads', bg: '#FFB000', ph: 'Choisissez votre créneau', url: 'https://calendly.com/consultant-robinvincent/' },
-        li: { img: '/images/photos/kelian.jpg', title: 'Un café LinkedIn avec Kelian', sub: 'Pour parler de votre LinkedIn', tag: 'LinkedIn', bg: '#8FBEF7', ph: 'Choisissez votre créneau', url: 'https://calendly.com/kelian-ventes/rv-decouverte' },
-        idk: { img: '/images/photos/duo.jpg', title: 'Un café avec Robin et Kelian', sub: 'Pour faire le tour de votre acquisition', tag: 'Les deux', bg: '#FFE29A', ph: 'Choisissez votre créneau', url: 'https://calendly.com/kelian-ventes/rv-decouverte' }
+        g: { img: '/images/photos/robin.webp', title: 'Un café Google Ads avec Robin', sub: 'Pour parler de vos campagnes', tag: 'Google Ads', bg: '#FFB000', ph: 'Choisissez votre créneau', url: 'https://calendly.com/consultant-robinvincent/' },
+        li: { img: '/images/photos/kelian.webp', title: 'Un café LinkedIn avec Kelian', sub: 'Pour parler de votre LinkedIn', tag: 'LinkedIn', bg: '#8FBEF7', ph: 'Choisissez votre créneau', url: 'https://calendly.com/kelian-ventes/rv-decouverte' },
+        idk: { img: '/images/photos/duo.webp', title: 'Un café avec Robin et Kelian', sub: 'Pour faire le tour de votre acquisition', tag: 'Les deux', bg: '#FFE29A', ph: 'Choisissez votre créneau', url: 'https://calendly.com/kelian-ventes/rv-decouverte' }
       };
       const c = C[s.presta || 'idk'];
       const kk = (s.presta === 'g' || s.presta === 'li') ? s.presta : 'idk';
       const NM = { g: 'Robin', li: 'Kelian' };
       const POS = { idk: { K: [20, -7, 1, 1, 0], R: [190, 6, 1, 2, 0] }, g: { K: [300, 15, .72, 1, 1], R: [90, -2, 1.12, 3, 0] }, li: { K: [90, -2, 1.12, 3, 0], R: [300, 15, .72, 1, 1] } };
-      const pst = (v) => 'left:' + v[0] + 'px;transform:rotate(' + v[1] + 'deg) scale(' + v[2] + ');z-index:' + v[3] + ';filter:grayscale(' + v[4] + ');opacity:' + (v[4] ? .55 : 1);
+      const pst = (v) => 'left:' + (typeof window !== 'undefined' && window.innerWidth < 600 ? Math.min(v[0], 175) : v[0]) + 'px;transform:rotate(' + v[1] + 'deg) scale(' + v[2] + ');z-index:' + v[3] + ';filter:grayscale(' + v[4] + ');opacity:' + (v[4] ? .55 : 1);
       return { pr, onPz,
         polK: pst(POS[kk].K), polR: pst(POS[kk].R),
         polSay: kk === 'idk' ? 'Vous hésitez ? On sera deux autour du café.' : 'C’est ' + NM[kk] + ' qui vous sert le café !',
@@ -1069,7 +1110,7 @@ class Component extends DCLogic {
           return s.presta ? (window.kRdv(s.presta), this.setState({ step: 2, err: '' })) : this.setState({ err: 'Dites-nous juste ce qui vous intéresse, même « je ne sais pas encore ».' });
         },
         prev: () => this.setState({ step: 1 }),
-        calImg: c.img, calTitle: c.title, calSub: c.sub, calTag: c.tag, calBg: c.bg, calPh: c.ph, calUrl: c.url, calEmbed: c.url + '?embed_domain=kortado.fr&embed_type=Inline&hide_gdpr_banner=1' };
+        calImg: c.img, calTitle: c.title, calSub: c.sub, calTag: c.tag, calBg: c.bg, calPh: c.ph, calUrl: c.url, calOk: !!(s.calOn || (typeof window.getCkyConsent === 'function' && ((window.getCkyConsent() || {}).categories || {}).functional)), calAsk: !(s.calOn || (typeof window.getCkyConsent === 'function' && ((window.getCkyConsent() || {}).categories || {}).functional)), onCal: () => this.setState({ calOn: true }), calEmbed: c.url + '?embed_domain=kortado.fr&embed_type=Inline&hide_gdpr_banner=1' };
     };
 
   }

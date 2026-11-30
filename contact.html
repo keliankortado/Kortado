@@ -480,6 +480,45 @@ textarea.inp{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.5}
 #confiance .ylg-pl{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#1E2A44;color:#FFFFFF;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;font-weight:800;line-height:1}
 #confiance .ylg-t{font-family:'Gochi Hand',cursive;font-size:22px;line-height:1.1}
 </style>
+<style>
+/* Lot mobile */
+.mnav{display:none}
+@media (max-width:1023px){
+html{zoom:1 !important}
+.mnav{display:block;order:3;flex:none;margin-left:4px}
+.mnav>summary{list-style:none;cursor:pointer;width:46px;height:46px;border:2px solid #1E2A44;border-radius:12px;background:#FFFFFF;box-shadow:3px 3px 0 #1E2A44;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;box-sizing:border-box}
+.mnav>summary::-webkit-details-marker{display:none}
+.mnav>summary:focus-visible{outline:3px solid #2F6FD6;outline-offset:3px}
+.mnav>summary i{display:block;width:20px;height:2.5px;border-radius:2px;background:#1E2A44;transition:transform .2s ease,opacity .2s ease}
+.mnav[open]>summary i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.mnav[open]>summary i:nth-child(2){opacity:0}
+.mnav[open]>summary i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.mnav-p{position:absolute;left:0;right:0;top:100%;background:#FCFBF8;border-bottom:2px solid #1E2A44;box-shadow:0 10px 0 rgba(30,42,68,.12);display:flex;flex-direction:column;padding:6px 0 10px;z-index:30}
+.mnav-p a{display:block;padding:14px 22px;font-family:'Plus Jakarta Sans',sans-serif;font-size:20px;font-weight:800;letter-spacing:-0.02em;color:#1E2A44;text-decoration:none;border-bottom:1px dashed rgba(30,42,68,.22)}
+.mnav-p a:last-child{border-bottom:0}
+.mnav-p a[aria-current]{background:#FFE29A}
+header>div,.hd-in{padding:12px 16px !important;gap:8px !important}
+header .live{display:none !important}
+header a[aria-label="Kortado, accueil"]{font-size:32px !important}
+header .btn{min-height:44px !important;padding:0 14px !important;font-size:14px !important;white-space:nowrap}
+#faq .g2{grid-template-columns:minmax(0,1fr) !important;gap:20px !important}
+#faq .g2>div:first-child:not(.cell){padding:0 !important}
+#faq .g2>.cell:first-child{padding:56px 20px 4px !important}
+#rdv .motiv-row{display:none !important}
+#rdv .fsend .btn{width:100%;justify-content:center;font-size:16px !important;padding:0 18px !important;min-height:54px}
+.eng-note.eng-below{position:static !important;margin:22px 0 0 !important}
+#rdv .form{padding:26px 20px 22px !important}
+#rdv .steps{flex-wrap:wrap}
+#rdv .steps li{white-space:nowrap}
+#rdv .fsend .btn{font-size:15px !important}
+section[aria-labelledby="hero-h"] p.p3,.chero p.sub{font-size:17px !important}
+footer span a{display:inline-block;padding:8px 0}
+.fl a{line-height:2.6 !important}
+}
+/* Agenda Calendly : affiché après accord */
+#rdv .cal-gate{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:240px;padding:20px;text-align:center}
+#rdv .cal-gate span{color:#4A5670;font-weight:500;max-width:36ch}
+</style>
 </head>
 <body>
 <div id="dc-root">
@@ -489,6 +528,7 @@ textarea.inp{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.5}
 <header style="position: sticky; top: 0; z-index: 20; background: #FCFBF8; border-bottom: 2px solid #1E2A44">
 <div style="max-width: none; margin: 0; padding: 20px 44px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px">
 <div style="flex: 1 1 0; display: flex"><a href="/" aria-label="Kortado, accueil" style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -0.045em; text-decoration: none; line-height: 1">kortado<span style="color: #FFB000">.</span></a></div>
+<details class="mnav"><summary aria-label="Menu"><i></i><i></i><i></i></summary><nav class="mnav-p" aria-label="Menu mobile"><a href="/">Accueil</a><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a><a href="/contact" aria-current="page">Contact</a></nav></details>
 <nav aria-label="Navigation principale" class="nav navl">
 <a class="nl" href="/google-ads">Google Ads</a>
 <a class="nl" href="/linkedin">LinkedIn</a>
@@ -505,8 +545,8 @@ textarea.inp{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.5}
 <section aria-labelledby="hero-h" class="row" style="position: relative; overflow: hidden; background-color: #FFF3D1">
 <div class="frame" style="padding: 64px 40px 140px; max-width: 1600px">
 <div class="chero">
-<img class="sticker-img bob" src="/images/sticker-graphique.png" alt="" style="left: 0; top: 40px; width: 230px; --r: -8deg">
-<img class="sticker-img bob" src="/images/sticker-le-cool.png" alt="" style="right: 30px; top: 150px; width: 150px; --r: 10deg; animation-delay: -1.6s">
+<img class="sticker-img bob" src="/images/sticker-graphique.webp" alt="" style="left: 0; top: 40px; width: 230px; --r: -8deg">
+<img class="sticker-img bob" src="/images/sticker-le-cool.webp" alt="" style="right: 30px; top: 150px; width: 150px; --r: 10deg; animation-delay: -1.6s">
 <span class="kk p1"><span>La porte est ouverte, le café est chaud</span> <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 C21 14 26 19 38 20 C26 21 21 26 20 38 C19 26 14 21 2 20 C14 19 19 14 20 2 Z" fill="#FFB000" stroke="#1E2A44" stroke-width="2.5" stroke-linejoin="round"></path></svg></span>
 <h1 id="hero-h" class="p2">Rejoignez nos <span class="hlw">clients contents</span>.</h1>
 <p class="sub p3">Deux minutes pour nous dire qui vous êtes, <br>et vous choisissez votre créneau dans la foulée</p>
@@ -526,8 +566,8 @@ textarea.inp{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.5}
 <p style="margin:0;max-width:38ch;font-size:19px;font-weight:600">Donnez-nous quelques infos, puis l’agenda s’ouvre. On vous oriente vers le bon interlocuteur, vous n’avez rien à choisir.</p>
 <ol class="steps"><li class="on"><span>1</span>Vos infos</li><li class=""><span>2</span>Votre créneau</li></ol>
 <div class="kst2" aria-live="polite">
-<div class="kpol" style="left:20px;transform:rotate(-7deg) scale(1);z-index:1;filter:grayscale(0);opacity:1"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
-<div class="kpol" style="left:190px;transform:rotate(6deg) scale(1);z-index:2;filter:grayscale(0);opacity:1"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
+<div class="kpol" style="left:20px;transform:rotate(-7deg) scale(1);z-index:1;filter:grayscale(0);opacity:1"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.webp" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
+<div class="kpol" style="left:190px;transform:rotate(6deg) scale(1);z-index:2;filter:grayscale(0);opacity:1"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.webp" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
 </div>
 <span class="hand ksay">Vous hésitez ? On sera deux autour du café.</span>
 </div>
@@ -545,7 +585,7 @@ textarea.inp{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.5}
 <p class="err" role="status"></p>
 
 
-<img loading="lazy" decoding="async" src="/images/tasse.png" alt="" class="fcup cup">
+<img loading="lazy" decoding="async" src="/images/tasse.webp" alt="" class="fcup cup">
 </div>
 </div>
 </div>
@@ -558,8 +598,8 @@ textarea.inp{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.5}
 <div class="frame sec">
 <div class="ctr"><span class="kk">Vous préférez un appel ?</span><h2 id="app-h" class="giant h2s">Appelez-nous, <span class="hlw" style="background:linear-gradient(transparent 14%,#FFFFFF 14%,#FFFFFF 92%,transparent 92%) !important">tout simplement</span>.</h2><p style="margin:0;max-width:48ch;font-size:19px;font-weight:600"><br></p></div>
 <div class="calls">
-<article class="card callc tl"><span class="sph"><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="Kelian"></span><div><span class="tag" style="background:#8FBEF7">LinkedIn</span><h3 style="margin-top:10px">Kelian</h3><div class="cline"><a class="tel" href="tel:+33601297191"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>06 01 29 71 91</a><a class="mail" href="mailto:kmercier.work@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>kmercier.work@gmail.com</a></div></div></article>
-<article class="card callc tr"><span class="sph"><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="Robin"></span><div><span class="tag" style="background:#FFB000">Google Ads</span><h3 style="margin-top:10px">Robin</h3><div class="cline"><a class="tel" href="tel:+33611455480"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>06 11 45 54 80</a><a class="mail" href="mailto:consultant@robinvincent.fr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>consultant@robinvincent.fr</a></div></div></article>
+<article class="card callc tl"><span class="sph"><img loading="lazy" decoding="async" src="/images/photos/kelian.webp" alt="Kelian"></span><div><span class="tag" style="background:#8FBEF7">LinkedIn</span><h3 style="margin-top:10px">Kelian</h3><div class="cline"><a class="tel" href="tel:+33601297191"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>06 01 29 71 91</a><a class="mail" href="mailto:kmercier.work@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>kmercier.work@gmail.com</a></div></div></article>
+<article class="card callc tr"><span class="sph"><img loading="lazy" decoding="async" src="/images/photos/robin.webp" alt="Robin"></span><div><span class="tag" style="background:#FFB000">Google Ads</span><h3 style="margin-top:10px">Robin</h3><div class="cline"><a class="tel" href="tel:+33611455480"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>06 11 45 54 80</a><a class="mail" href="mailto:consultant@robinvincent.fr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>consultant@robinvincent.fr</a></div></div></article>
 </div>
 <p class="mono" style="margin:36px 0 0;text-align:center;font-size:13px;color:#4A5670">KORTADO · 5 ALLÉE DES TILLEULS, 69570 DARDILLY · <a href="mailto:contact@kortado.fr" style="color:inherit">CONTACT@KORTADO.FR</a></p>
 </div>
@@ -610,7 +650,7 @@ textarea.inp{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.5}
 </footer>
 </div>
 
-<p style="margin: 0">Répar intercalaire, page V2, contact : ils sont buggés.</p></div>
+</div>
 </div>
 <template id="dc-tpl">
 
@@ -619,6 +659,7 @@ textarea.inp{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.5}
 <header style="position: sticky; top: 0; z-index: 20; background: {{fond}}; border-bottom: 2px solid #1E2A44">
 <div style="max-width: none; margin: 0; padding: 20px 44px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px">
 <div style="flex: 1 1 0; display: flex"><a href="/" aria-label="Kortado, accueil" style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -0.045em; text-decoration: none; line-height: 1">kortado<span style="color: #FFB000">.</span></a></div>
+<details class="mnav"><summary aria-label="Menu"><i></i><i></i><i></i></summary><nav class="mnav-p" aria-label="Menu mobile"><a href="/">Accueil</a><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a><a href="/contact" aria-current="page">Contact</a></nav></details>
 <nav aria-label="Navigation principale" class="nav navl">
 <a class="nl" href="/google-ads">Google Ads</a>
 <a class="nl" href="/linkedin">LinkedIn</a>
@@ -635,8 +676,8 @@ textarea.inp{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.5}
 <section aria-labelledby="hero-h" class="row" style="position: relative; overflow: hidden; background-color: #FFF3D1">
 <div class="frame" style="padding: 64px 40px 140px; max-width: 1600px">
 <div class="chero">
-<img class="sticker-img bob" src="/images/sticker-graphique.png" alt="" style="left: 0; top: 40px; width: 230px; --r: -8deg">
-<img class="sticker-img bob" src="/images/sticker-le-cool.png" alt="" style="right: 30px; top: 150px; width: 150px; --r: 10deg; animation-delay: -1.6s">
+<img class="sticker-img bob" src="/images/sticker-graphique.webp" alt="" style="left: 0; top: 40px; width: 230px; --r: -8deg">
+<img class="sticker-img bob" src="/images/sticker-le-cool.webp" alt="" style="right: 30px; top: 150px; width: 150px; --r: 10deg; animation-delay: -1.6s">
 <span class="kk p1"><span>La porte est ouverte, le café est chaud</span> <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 C21 14 26 19 38 20 C26 21 21 26 20 38 C19 26 14 21 2 20 C14 19 19 14 20 2 Z" fill="#FFB000" stroke="#1E2A44" stroke-width="2.5" stroke-linejoin="round"></path></svg></span>
 <h1 id="hero-h" class="p2">Rejoignez nos <span class="hlw">clients contents</span>.</h1>
 <p class="sub p3">Deux minutes pour nous dire qui vous êtes, <br>et vous choisissez votre créneau dans la foulée</p>
@@ -656,8 +697,8 @@ textarea.inp{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.5}
 <p style="margin:0;max-width:38ch;font-size:19px;font-weight:600">Donnez-nous quelques infos, puis l’agenda s’ouvre. On vous oriente vers le bon interlocuteur, vous n’avez rien à choisir.</p>
 <ol class="steps"><li class="{{st1}}"><span>1</span>Vos infos</li><li class="{{st2}}"><span>2</span>{{step2Txt}}</li></ol>
 <div class="kst2" aria-live="polite">
-<div class="kpol" style="{{polK}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
-<div class="kpol" style="{{polR}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
+<div class="kpol" style="{{polK}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/kelian.webp" alt="Kelian"><span class="hand">Kelian · LinkedIn</span></div>
+<div class="kpol" style="{{polR}}"><span class="ktape" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/images/photos/robin.webp" alt="Robin"><span class="hand">Robin · Google Ads</span></div>
 </div>
 <span class="hand ksay">{{polSay}}</span>
 </div>
@@ -676,10 +717,10 @@ textarea.inp{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.5}
 </sc-if>
 <sc-if value="{{showCal}}" hint-placeholder-val="{{ false }}">
 <div class="calhd"><span class="sph" style="width:64px;height:64px"><img loading="lazy" decoding="async" src="{{calImg}}" alt=""></span><span><b>{{calTitle}}</b><span class="s">{{calSub}}</span></span><span class="tag" style="background:{{calBg}}">{{calTag}}</span></div>
-<div class="cal-box" style="border:2px solid #1E2A44;border-radius:14px"><span style="color:#4A5670;font-weight:500">25 minutes, en visio ou autour d’un vrai café à Lyon.</span><iframe class="cal-if" src="{{calEmbed}}" title="Choisir un créneau avec Kortado" loading="lazy"></iframe><a class="cal-alt" href="{{calUrl}}" target="_blank" rel="noopener">Le calendrier ne s’affiche pas ? Ouvrir dans un nouvel onglet <span aria-hidden="true">↗</span></a></div>
+<div class="cal-box" style="border:2px solid #1E2A44;border-radius:14px"><span style="color:#4A5670;font-weight:500">25 minutes, en visio ou autour d’un vrai café à Lyon.</span><sc-if value="{{calOk}}"><iframe class="cal-if" src="{{calEmbed}}" title="Choisir un créneau avec Kortado" loading="lazy"></iframe></sc-if><sc-if value="{{calAsk}}"><div class="cal-gate"><strong style="font-size:20px">Choisissez votre créneau</strong><span>L’agenda est fourni par Calendly, qui dépose ses propres cookies. Il s’affiche après votre accord.</span><button type="button" class="btn b-a pill" onClick="{{onCal}}" style="background:#FFB000;color:#1E2A44;min-height:48px">Afficher l’agenda</button></div></sc-if><a class="cal-alt" href="{{calUrl}}" target="_blank" rel="noopener">Le calendrier ne s’affiche pas ? Ouvrir dans un nouvel onglet <span aria-hidden="true">↗</span></a></div>
 <button type="button" class="backbtn" onClick="{{prev}}">← Modifier mes infos</button>
 </sc-if>
-<img loading="lazy" decoding="async" src="/images/tasse.png" alt="" class="fcup cup">
+<img loading="lazy" decoding="async" src="/images/tasse.webp" alt="" class="fcup cup">
 </div>
 </div>
 </div>
@@ -692,8 +733,8 @@ textarea.inp{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.5}
 <div class="frame sec">
 <div class="ctr"><span class="kk">Vous préférez un appel ?</span><h2 id="app-h" class="giant h2s">Appelez-nous, <span class="hlw" style="background:linear-gradient(transparent 14%,#FFFFFF 14%,#FFFFFF 92%,transparent 92%) !important">tout simplement</span>.</h2><p style="margin:0;max-width:48ch;font-size:19px;font-weight:600"><br></p></div>
 <div class="calls">
-<article class="card callc tl"><span class="sph"><img loading="lazy" decoding="async" src="/images/photos/kelian.jpg" alt="Kelian"></span><div><span class="tag" style="background:#8FBEF7">LinkedIn</span><h3 style="margin-top:10px">Kelian</h3><div class="cline"><a class="tel" href="tel:+33601297191"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>06 01 29 71 91</a><a class="mail" href="mailto:kmercier.work@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>kmercier.work@gmail.com</a></div></div></article>
-<article class="card callc tr"><span class="sph"><img loading="lazy" decoding="async" src="/images/photos/robin.jpg" alt="Robin"></span><div><span class="tag" style="background:#FFB000">Google Ads</span><h3 style="margin-top:10px">Robin</h3><div class="cline"><a class="tel" href="tel:+33611455480"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>06 11 45 54 80</a><a class="mail" href="mailto:consultant@robinvincent.fr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>consultant@robinvincent.fr</a></div></div></article>
+<article class="card callc tl"><span class="sph"><img loading="lazy" decoding="async" src="/images/photos/kelian.webp" alt="Kelian"></span><div><span class="tag" style="background:#8FBEF7">LinkedIn</span><h3 style="margin-top:10px">Kelian</h3><div class="cline"><a class="tel" href="tel:+33601297191"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>06 01 29 71 91</a><a class="mail" href="mailto:kmercier.work@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>kmercier.work@gmail.com</a></div></div></article>
+<article class="card callc tr"><span class="sph"><img loading="lazy" decoding="async" src="/images/photos/robin.webp" alt="Robin"></span><div><span class="tag" style="background:#FFB000">Google Ads</span><h3 style="margin-top:10px">Robin</h3><div class="cline"><a class="tel" href="tel:+33611455480"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>06 11 45 54 80</a><a class="mail" href="mailto:consultant@robinvincent.fr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E2A44" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>consultant@robinvincent.fr</a></div></div></article>
 </div>
 <p class="mono" style="margin:36px 0 0;text-align:center;font-size:13px;color:#4A5670">KORTADO · 5 ALLÉE DES TILLEULS, 69570 DARDILLY · <a href="mailto:contact@kortado.fr" style="color:inherit">CONTACT@KORTADO.FR</a></p>
 </div>
@@ -744,7 +785,7 @@ textarea.inp{min-height:140px;padding:14px 16px;resize:vertical;line-height:1.5}
 </footer>
 </div>
 
-<p style="margin: 0">Répar intercalaire, page V2, contact : ils sont buggés.</p></div>
+</div>
 </template>
 <script type="application/json" id="dc-props">{"fond":{"editor":"color","default":"#FCFBF8"},"$preview":{"width":1440,"height":2350}}</script>
 <script src="/js/dc-lite.js"></script>
@@ -755,15 +796,15 @@ class Component extends DCLogic {
     const s = this.state, pr = {}, on = {};
     ['g', 'li', 'both', 'idk'].forEach(k => { pr[k] = s.presta === k ? 'true' : 'false'; on[k] = () => this.setState({ presta: s.presta === k ? null : k, err: '' }); });
     const C = {
-      g: { img: '/images/photos/robin.jpg', title: 'Un café Google Ads avec Robin', sub: 'Pour parler de vos campagnes', tag: 'Google Ads', bg: '#FFB000', ph: 'Choisissez votre créneau', url: 'https://calendly.com/consultant-robinvincent/' },
-      li: { img: '/images/photos/kelian.jpg', title: 'Un café LinkedIn avec Kelian', sub: 'Pour parler de votre LinkedIn', tag: 'LinkedIn', bg: '#8FBEF7', ph: 'Choisissez votre créneau', url: 'https://calendly.com/kelian-ventes/rv-decouverte' },
-      both: { img: '/images/photos/duo.jpg', title: 'Un café avec Robin et Kelian', sub: 'Pour faire le tour de votre acquisition', tag: 'Les deux', bg: '#FFE29A', ph: 'Choisissez votre créneau', url: 'https://calendly.com/kelian-ventes/rv-decouverte' }
+      g: { img: '/images/photos/robin.webp', title: 'Un café Google Ads avec Robin', sub: 'Pour parler de vos campagnes', tag: 'Google Ads', bg: '#FFB000', ph: 'Choisissez votre créneau', url: 'https://calendly.com/consultant-robinvincent/' },
+      li: { img: '/images/photos/kelian.webp', title: 'Un café LinkedIn avec Kelian', sub: 'Pour parler de votre LinkedIn', tag: 'LinkedIn', bg: '#8FBEF7', ph: 'Choisissez votre créneau', url: 'https://calendly.com/kelian-ventes/rv-decouverte' },
+      both: { img: '/images/photos/duo.webp', title: 'Un café avec Robin et Kelian', sub: 'Pour faire le tour de votre acquisition', tag: 'Les deux', bg: '#FFE29A', ph: 'Choisissez votre créneau', url: 'https://calendly.com/kelian-ventes/rv-decouverte' }
     };
     const c = C[s.presta === 'idk' ? 'both' : (s.presta || 'both')];
     const kk = (s.presta === 'g' || s.presta === 'li') ? s.presta : 'idk';
     const NM = { g: 'Robin', li: 'Kelian' };
     const POS = { idk: { K: [20, -7, 1, 1, 0], R: [190, 6, 1, 2, 0] }, g: { K: [300, 15, .72, 1, 1], R: [90, -2, 1.12, 3, 0] }, li: { K: [90, -2, 1.12, 3, 0], R: [300, 15, .72, 1, 1] } };
-    const pst = (v) => 'left:' + v[0] + 'px;transform:rotate(' + v[1] + 'deg) scale(' + v[2] + ');z-index:' + v[3] + ';filter:grayscale(' + v[4] + ');opacity:' + (v[4] ? .55 : 1);
+    const pst = (v) => 'left:' + (typeof window !== 'undefined' && window.innerWidth < 600 ? Math.min(v[0], 175) : v[0]) + 'px;transform:rotate(' + v[1] + 'deg) scale(' + v[2] + ');z-index:' + v[3] + ';filter:grayscale(' + v[4] + ');opacity:' + (v[4] ? .55 : 1);
     return { fond: this.props.fond ?? '#FCFBF8', pr, on,
       polK: pst(POS[kk].K), polR: pst(POS[kk].R),
       polSay: kk === 'idk' ? 'Vous hésitez ? On sera deux autour du café.' : 'C’est ' + NM[kk] + ' qui vous sert le café !',
@@ -780,7 +821,7 @@ class Component extends DCLogic {
         return s.presta ? (window.kRdv(s.presta), this.setState({ step: 2, err: '' })) : this.setState({ err: 'Dites-nous juste ce qui vous intéresse, même « je ne sais pas encore ».' });
       },
       prev: () => this.setState({ step: 1 }), err: s.err,
-      calImg: c.img, calTitle: c.title, calSub: c.sub, calTag: c.tag, calBg: c.bg, calPh: c.ph, calUrl: c.url, calEmbed: c.url + '?embed_domain=kortado.fr&embed_type=Inline&hide_gdpr_banner=1' };
+      calImg: c.img, calTitle: c.title, calSub: c.sub, calTag: c.tag, calBg: c.bg, calPh: c.ph, calUrl: c.url, calOk: !!(s.calOn || (typeof window.getCkyConsent === 'function' && ((window.getCkyConsent() || {}).categories || {}).functional)), calAsk: !(s.calOn || (typeof window.getCkyConsent === 'function' && ((window.getCkyConsent() || {}).categories || {}).functional)), onCal: () => this.setState({ calOn: true }), calEmbed: c.url + '?embed_domain=kortado.fr&embed_type=Inline&hide_gdpr_banner=1' };
   }
 }
 </script>
