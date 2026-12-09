@@ -212,17 +212,20 @@ h2.giant,#rdv .h2s{font-size:clamp(32px,9.5vw,42px) !important;line-height:1 !im
 
 <div style="margin-top:32px">
 <div class="shd"><h2 class="giant" style="font-size:44px">Dernier article</h2></div>
-<a class="card feat" href="/blog/ghostwriter-linkedin">
-<div style="padding:20px;border-right:2px solid #1E2A44;display:flex;align-items:center"><div class="v" style="background-color:#FFF3D1"><span class="vw" style="font-size:72px">ghostwriter</span><svg viewBox="0 0 200 30" aria-hidden="true" style="position:absolute;left:34%;top:70%;width:32%;overflow:visible"><path d="M4 20 C40 6 80 28 120 14 C150 4 176 20 196 12" fill="none" stroke="#1E2A44" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path></svg><svg viewBox="0 0 60 110" aria-hidden="true" style="position:absolute;right:16%;top:16%;width:26px;overflow:visible"><path d="M10 40 L26 30 M14 66 L34 64 M18 92 L34 100" fill="none" stroke="#1E2A44" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div>
+<a class="card feat" href="/blog/personal-branding-linkedin">
+<div style="padding:20px;border-right:2px solid #1E2A44;display:flex;align-items:center"><div class="v" style="background-color:#FFF3D1"><span class="vw" style="font-size:72px">Personal Branding</span><svg viewBox="0 0 200 30" aria-hidden="true" style="position:absolute;left:34%;top:70%;width:32%;overflow:visible"><path d="M4 20 C40 6 80 28 120 14 C150 4 176 20 196 12" fill="none" stroke="#1E2A44" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path></svg><svg viewBox="0 0 60 110" aria-hidden="true" style="position:absolute;right:16%;top:16%;width:26px;overflow:visible"><path d="M10 40 L26 30 M14 66 L34 64 M18 92 L34 100" fill="none" stroke="#1E2A44" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div>
 <div style="padding:36px 40px;display:flex;flex-direction:column;justify-content:center;gap:16px">
-<span style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="tagp" style="background:#8FBEF7">LinkedIn</span><span class="sm">8 min</span></span>
-<span class="giant" style="font-size:42px;line-height:1.04">Ghostwriter LinkedIn : rôle, prix et méthode pour publier sans écrire</span>
-<span style="font-size:18px;font-weight:600;color:#4A5670">Ce que fait un ghostwriter LinkedIn, combien ça coûte, combien de temps ça vous prend, et comment savoir si c’est le bon moment.</span>
+<span style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="tagp" style="background:#8FBEF7">LinkedIn</span><span class="sm">10 min</span></span>
+<span class="giant" style="font-size:42px;line-height:1.04">Personal branding LinkedIn : le guide pour vous faire connaître (et trouver des clients)</span>
+<span style="font-size:18px;font-weight:600;color:#4A5670">Mettre en avant votre personnalité et ce qui vous rend unique, puis le faire savoir avec un profil clair et des posts réguliers : la méthode pour sortir du lot sur LinkedIn.</span>
 <span style="display:flex;align-items:center;gap:10px;font-weight:600;color:#4A5670;font-size:15px"><img class="av" src="/images/photos/kelian.webp" alt="" width="40" height="40">Kelian Mercier · 9 déc. 2026</span>
 <span class="btn" style="align-self:flex-start">Lire l’article <span aria-hidden="true">→</span></span></div></a>
 </div>
 
-
+<div style="margin-top:80px">
+<div class="shd"><h2 class="giant" style="font-size:44px">LinkedIn</h2><button class="more" type="button">Voir tout <span aria-hidden="true">→</span></button></div>
+<div class="cg"><a class="card" href="/blog/ghostwriter-linkedin"><div style="margin:12px 12px 0"><div class="v" style="background-color:#FFF3D1"><span class="vw" style="font-size:56px">ghostwriter</span><svg viewBox="0 0 200 30" aria-hidden="true" style="position:absolute;left:34%;top:70%;width:32%;overflow:visible"><path d="M4 20 C40 6 80 28 120 14 C150 4 176 20 196 12" fill="none" stroke="#1E2A44" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path></svg><svg viewBox="0 0 60 110" aria-hidden="true" style="position:absolute;right:16%;top:16%;width:26px;overflow:visible"><path d="M10 40 L26 30 M14 66 L34 64 M18 92 L34 100" fill="none" stroke="#1E2A44" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div></div>
+<div class="cb"><span style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="tagp" style="background:#8FBEF7">LinkedIn</span><span class="sm">8 min</span></span><b>Ghostwriter LinkedIn : rôle, prix et méthode pour publier sans écrire</b><span style="font-weight:600;color:#4A5670;font-size:15px">9 déc. 2026 · Kelian Mercier</span></div></a></div></div>
 
 
 </div></section></div>
@@ -315,6 +318,7 @@ class Component extends DCLogic {
   constructor(p) { super(p);
     // Articles du blog : le plus récent en premier. p = position dans « Les plus lus » (0 = absent).
     this.A = [
+      { href: '/blog/personal-branding-linkedin', c: 'li', word: 'Personal Branding', title: 'Personal branding LinkedIn : le guide pour vous faire connaître (et trouver des clients)', chapo: 'Mettre en avant votre personnalité et ce qui vous rend unique, puis le faire savoir avec un profil clair et des posts réguliers : la méthode pour sortir du lot sur LinkedIn.', read: '10 min', date: '9 déc. 2026', author: 'Kelian Mercier', photo: '/images/photos/kelian.webp', p: 0 },
       { href: '/blog/ghostwriter-linkedin', c: 'li', word: 'ghostwriter', title: 'Ghostwriter LinkedIn : rôle, prix et méthode pour publier sans écrire', chapo: 'Ce que fait un ghostwriter LinkedIn, combien ça coûte, combien de temps ça vous prend, et comment savoir si c’est le bon moment.', read: '8 min', date: '9 déc. 2026', author: 'Kelian Mercier', photo: '/images/photos/kelian.webp', p: 0 }
     ];
     this.state = { cat: 'all' };
