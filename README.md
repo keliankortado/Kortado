@@ -12,6 +12,8 @@ Site de l’agence Kortado (Google Ads & LinkedIn, Lyon), hébergé sur Netlify 
 | agence.html | /agence |
 | cas-clients.html | /cas-clients |
 | contact.html | /contact |
+| blog.html | /blog (liste des articles ; pour ajouter un article : une entrée de plus en tête de la liste `this.A` du script) |
+| blog/ghostwriter-linkedin.html | /blog/ghostwriter-linkedin (article) |
 | ressources.html | /ressources (guides et méthodes ; pour ajouter une ressource, une entrée de plus dans la liste `R` du script) |
 | cas-paul.html, cas-clement.html, cas-spa.html, cas-team-building-rse.html, cas-recyclage.html | études de cas |
 | mentions-legales.html, confidentialite.html | pages légales |
@@ -26,3 +28,10 @@ Site de l’agence Kortado (Google Ads & LinkedIn, Lyon), hébergé sur Netlify 
 - Images dans `images/` : kelian.png, robin.png, duo.png, tasse.png, tasse-agence.png, sticker-le-cool.png, sticker-graphique.png, sticker-accueil.png.
 - Formulaires : Netlify Forms (`formulaires.html` déclare `rendez-vous`, `methode-12-etapes`, `ressource-google-ads`, `analyse-pdf`, `guide-linkedin`). Les réponses arrivent dans Netlify › Forms.
 - Guide LinkedIn : le PDF est dans `ressources/guide-linkedin-kortado.pdf` (non indexé, voir `netlify.toml`). Pour le mettre à jour, remplacer le fichier en gardant le même nom.
+
+## Blog
+
+- Un article = un fichier `blog/<slug>.html` (gabarit de l’article « ghostwriter-linkedin » à copier), une entrée dans `this.A` de `blog.html`, une ligne dans `sitemap.xml`.
+- Dates : `datePublished` / `dateModified` dans le JSON-LD de l’article ; ne changer `dateModified` que pour une vraie mise à jour du contenu.
+- « Les plus lus » : champ `p` (1, 2, 3) dans `this.A`, choisi à la main ; le bloc s’affiche à partir de 2 articles choisis.
+- Après modification : relancer `outils/prerender.py` (il traite aussi `blog/*.html`).

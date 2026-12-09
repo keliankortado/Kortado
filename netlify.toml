@@ -12,3 +12,10 @@
   to = "/ressources.html"
   status = 200
   force = true
+
+# Blog : la page liste est blog.html (le dossier blog/ contient les articles)
+[[redirects]]
+  from = "/blog"
+  to = "/blog.html"
+  status = 200
+  force = true

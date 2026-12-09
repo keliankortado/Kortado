@@ -8,7 +8,7 @@ Le script recopie le rendu initial dans <div id="dc-root">…</div>.
 import re, glob
 from playwright.sync_api import sync_playwright
 
-files = [f for f in sorted(glob.glob('*.html')) if f != 'formulaires.html']
+files = [f for f in sorted(glob.glob('*.html') + glob.glob('blog/*.html')) if f != 'formulaires.html']
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1440, 'height': 900})
     for f in files:
