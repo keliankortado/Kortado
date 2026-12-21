@@ -6,10 +6,11 @@
   var root, tpl, comp, rendering = false, queued = false;
 
   function DCLogic(props) { this.props = props || {}; this.state = {}; }
-  DCLogic.prototype.setState = function (patch) {
+  DCLogic.prototype.setState = function (patch, cb) {
     var p = typeof patch === 'function' ? patch(this.state, this.props) : patch;
     if (p) for (var k in p) this.state[k] = p[k];
     schedule();
+    if (typeof cb === 'function') setTimeout(cb, 0); // rappel après le rendu, comme dans Claude Design
   };
   window.DCLogic = DCLogic;
 
