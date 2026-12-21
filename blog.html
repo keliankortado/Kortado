@@ -197,14 +197,26 @@ h2.giant,#rdv .h2s{font-size:clamp(32px,9.5vw,42px) !important;line-height:1 !im
 @media (max-width:1023px){.feat,.cg{grid-template-columns:minmax(0,1fr) !important}.feat .fv{border-right:0 !important;border-bottom:2px solid #1E2A44}.fv .vw{font-size:34px !important}.ftt{font-size:30px !important}}
 
 </style>
+<style>
+/* Menu déroulant LinkedIn (Dirigeants / Entreprises) */
+.ndd{position:relative;display:inline-flex}
+.ndd>.nl::after{content:"";display:inline-block;width:7px;height:7px;margin-left:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-3px) rotate(45deg);transition:transform .15s}
+.ndd:hover>.nl::after,.ndd:focus-within>.nl::after{transform:translateY(1px) rotate(-135deg)}
+.ndd-p{position:absolute;top:100%;left:50%;transform:translateX(-50%);padding-top:12px;display:none;z-index:40}
+.ndd:hover .ndd-p,.ndd:focus-within .ndd-p{display:block}
+.ndd-box{min-width:290px;background:#FFFFFF;border:2px solid #1E2A44;border-radius:16px;box-shadow:4px 4px 0 #1E2A44;padding:8px;display:flex;flex-direction:column;gap:4px}
+.ndd-box a{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:10px;text-decoration:none;color:#1E2A44}
+.ndd-box a:hover{background:#FFF3D1}
+.ndd-box b{font-weight:800;font-size:16px}.ndd-box span{font-size:14px;font-weight:600;color:#4A5670}
+</style>
 </head>
 <body>
 <div id="dc-root">
 <div class="root">
 <header class="hd"><div class="hd-in">
 <div style="flex:1 1 0;display:flex"><a class="logo" href="/" aria-label="Kortado, accueil">kortado<i>.</i></a></div>
-<details class="mnav"><summary aria-label="Menu"><i></i><i></i><i></i></summary><nav class="mnav-p" aria-label="Menu mobile"><a href="/">Accueil</a><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a><a href="/blog" aria-current="page">Blog</a><a href="/contact">Contact</a></nav></details>
-<nav class="nav" aria-label="Navigation principale"><a class="nl" href="/google-ads">Google Ads</a><a class="nl" href="/linkedin">LinkedIn</a><a class="nl" href="/cas-clients">Cas clients</a><a class="nl" href="/agence">L’agence</a><a class="nl" href="/ressources">Ressources</a><a class="nl" href="/blog" aria-current="page" style="background:#FFE29A">Blog</a><a class="nl" href="/contact">Contact</a></nav>
+<details class="mnav"><summary aria-label="Menu"><i></i><i></i><i></i></summary><nav class="mnav-p" aria-label="Menu mobile"><a href="/">Accueil</a><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn · Dirigeants</a><a href="/entreprises">LinkedIn · Entreprises</a><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a><a href="/blog" aria-current="page">Blog</a><a href="/contact">Contact</a></nav></details>
+<nav class="nav" aria-label="Navigation principale"><a class="nl" href="/google-ads">Google Ads</a><div class="ndd"><a class="nl" aria-haspopup="true" href="/linkedin">LinkedIn</a><div class="ndd-p"><div class="ndd-box"><a href="/linkedin"><b>Dirigeants</b><span>Accompagnement et ghostwriting</span></a><a href="/entreprises"><b>Entreprises</b><span>Formations pour vos équipes</span></a></div></div></div><a class="nl" href="/cas-clients">Cas clients</a><a class="nl" href="/agence">L’agence</a><a class="nl" href="/ressources">Ressources</a><a class="nl" href="/blog" aria-current="page" style="background:#FFE29A">Blog</a><a class="nl" href="/contact">Contact</a></nav>
 <div style="flex:1 1 0;display:flex;justify-content:flex-end"><a class="btn" href="/contact" style="min-height:48px;font-size:16px"><span class="live"></span>Prendre rendez-vous</a></div>
 </div></header>
 <main>
@@ -250,7 +262,7 @@ h2.giant,#rdv .h2s{font-size:clamp(32px,9.5vw,42px) !important;line-height:1 !im
 <div class="pied-in">
 <div class="fl" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; padding-bottom: 48px">
 <div><p style="margin: 0; font-weight: 600; color: #C9D3E3; max-width: 26ch">Agence d’acquisition Google Ads &amp; LinkedIn à Lyon.</p></div>
-<div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7; font-family: 'IBM Plex Mono', monospace">OFFRES</p><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a></div>
+<div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7; font-family: 'IBM Plex Mono', monospace">OFFRES</p><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a><a href="/entreprises">Formations LinkedIn</a></div>
 <div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7; font-family: 'IBM Plex Mono', monospace">KORTADO</p><a href="/">Accueil</a><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a><a href="/blog">Blog</a></div>
 <div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7; font-family: 'IBM Plex Mono', monospace">CONTACT</p><a href="/contact#rdv">Réserver un appel</a><a href="mailto:contact@kortado.fr">contact@kortado.fr</a><a href="/contact">5 allée des Tilleuls, 69570 Dardilly</a></div>
 </div>
@@ -264,8 +276,8 @@ h2.giant,#rdv .h2s{font-size:clamp(32px,9.5vw,42px) !important;line-height:1 !im
 <div class="root">
 <header class="hd"><div class="hd-in">
 <div style="flex:1 1 0;display:flex"><a class="logo" href="/" aria-label="Kortado, accueil">kortado<i>.</i></a></div>
-<details class="mnav"><summary aria-label="Menu"><i></i><i></i><i></i></summary><nav class="mnav-p" aria-label="Menu mobile"><a href="/">Accueil</a><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a><a href="/blog" aria-current="page">Blog</a><a href="/contact">Contact</a></nav></details>
-<nav class="nav" aria-label="Navigation principale"><a class="nl" href="/google-ads">Google Ads</a><a class="nl" href="/linkedin">LinkedIn</a><a class="nl" href="/cas-clients">Cas clients</a><a class="nl" href="/agence">L’agence</a><a class="nl" href="/ressources">Ressources</a><a class="nl" href="/blog" aria-current="page" style="background:#FFE29A">Blog</a><a class="nl" href="/contact">Contact</a></nav>
+<details class="mnav"><summary aria-label="Menu"><i></i><i></i><i></i></summary><nav class="mnav-p" aria-label="Menu mobile"><a href="/">Accueil</a><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn · Dirigeants</a><a href="/entreprises">LinkedIn · Entreprises</a><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a><a href="/blog" aria-current="page">Blog</a><a href="/contact">Contact</a></nav></details>
+<nav class="nav" aria-label="Navigation principale"><a class="nl" href="/google-ads">Google Ads</a><div class="ndd"><a class="nl" aria-haspopup="true" href="/linkedin">LinkedIn</a><div class="ndd-p"><div class="ndd-box"><a href="/linkedin"><b>Dirigeants</b><span>Accompagnement et ghostwriting</span></a><a href="/entreprises"><b>Entreprises</b><span>Formations pour vos équipes</span></a></div></div></div><a class="nl" href="/cas-clients">Cas clients</a><a class="nl" href="/agence">L’agence</a><a class="nl" href="/ressources">Ressources</a><a class="nl" href="/blog" aria-current="page" style="background:#FFE29A">Blog</a><a class="nl" href="/contact">Contact</a></nav>
 <div style="flex:1 1 0;display:flex;justify-content:flex-end"><a class="btn" href="/contact" style="min-height:48px;font-size:16px"><span class="live"></span>Prendre rendez-vous</a></div>
 </div></header>
 <main>
@@ -314,7 +326,7 @@ h2.giant,#rdv .h2s{font-size:clamp(32px,9.5vw,42px) !important;line-height:1 !im
 <div class="pied-in">
 <div class="fl" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; padding-bottom: 48px">
 <div><p style="margin: 0; font-weight: 600; color: #C9D3E3; max-width: 26ch">Agence d’acquisition Google Ads &amp; LinkedIn à Lyon.</p></div>
-<div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7; font-family: 'IBM Plex Mono', monospace">OFFRES</p><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a></div>
+<div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7; font-family: 'IBM Plex Mono', monospace">OFFRES</p><a href="/google-ads">Google Ads</a><a href="/linkedin">LinkedIn</a><a href="/entreprises">Formations LinkedIn</a></div>
 <div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7; font-family: 'IBM Plex Mono', monospace">KORTADO</p><a href="/">Accueil</a><a href="/cas-clients">Cas clients</a><a href="/agence">L’agence</a><a href="/ressources">Ressources</a><a href="/blog">Blog</a></div>
 <div><p class="mono" style="margin: 0 0 8px; font-size: 12px; color: #8FBEF7; font-family: 'IBM Plex Mono', monospace">CONTACT</p><a href="/contact#rdv">Réserver un appel</a><a href="mailto:contact@kortado.fr">contact@kortado.fr</a><a href="/contact">5 allée des Tilleuls, 69570 Dardilly</a></div>
 </div>
